@@ -198,3 +198,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus l
     ["eng", "공과대학 3호관", "Engineering Bldg 3", "공과대학 3호관(B20)", null, 3.5],
     ["human", "생활과학대학", "Human Ecology", "생활과학대학", null, 3.5]
   ] }, window.SCHOOL.shuttle || {});
+// 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
+window.SCHOOL.menu = [["낙지비빔밥", "Octopus bibimbap", "🐙", 1.16, 140], ["민어탕", "Croaker soup", "🍲", 1.12, 190]];
