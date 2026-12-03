@@ -31,7 +31,7 @@
         c.strokeStyle="#e9f3eb"; c.lineWidth=4; c.strokeRect(left+5,top+5,w-10,h-10);
         c.fillStyle="white"; c.textAlign="center"; c.textBaseline="middle";
         c.font="bold 30px system-ui,sans-serif";
-        c.fillText(window.SCHOOL.short[1]+" SHUTTLE   "+String(i+1).padStart(2,"0"),left+w/2,top+43);
+        c.fillText(window.SCHOOL.short[1].toUpperCase()+" SHUTTLE   "+String(i+1).padStart(2,"0"),left+w/2,top+43);
         let size=53;
         do { c.font="bold "+size--+"px system-ui,sans-serif"; } while(c.measureText(label).width>w-24);
         c.fillText(label,left+w/2,top+105);
