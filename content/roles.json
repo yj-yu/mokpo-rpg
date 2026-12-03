@@ -1,0 +1,343 @@
+{
+ "note": "목포대 도림캠퍼스 명소와 역할 길. 건물 이름은 OSM과 tools/site.json overrides_osm(카카오맵 건물 표기로 확인)에 있는 것만 쓴다. 실존 인물 이름 금지.",
+ "spots": [
+  {
+   "id": "gate",
+   "n": "캠퍼스 서쪽 입구",
+   "r": 26,
+   "d": "영산로에서 목포대학교도로로 들어서는 길목. 버스에서 내린 사람들이 여기서 흩어진다.",
+   "en": {
+    "n": "West Entrance",
+    "d": "Where the university road leaves Yeongsan-ro. People off the bus spread out from here."
+   },
+   "c": [
+    -560,
+    255
+   ]
+  },
+  {
+   "id": "pond",
+   "n": "분수대",
+   "r": 24,
+   "d": "캠퍼스 한복판 작은 물가. 약속 장소로 이만한 데가 없다.",
+   "en": {
+    "n": "Fountain",
+    "d": "A small pool in the middle of campus. No better place to meet up."
+   },
+   "c": [
+    -231,
+    -25
+   ],
+   "area": "분수대"
+  },
+  {
+   "id": "field",
+   "n": "대운동장",
+   "r": 40,
+   "d": "체육대회 날이면 학과 깃발이 줄지어 서는 운동장.",
+   "en": {
+    "n": "Main Field",
+    "d": "On sports day, department flags line up along this field."
+   },
+   "c": [
+    -510,
+    392
+   ],
+   "area": "목포대학교 대운동장"
+  },
+  {
+   "id": "park",
+   "n": "잔디 광장",
+   "r": 30,
+   "d": "건물 사이 잔디밭. 점심 먹고 잠깐 눕기 좋은 곳.",
+   "en": {
+    "n": "The Lawn",
+    "d": "A lawn between buildings. Good for a short lie-down after lunch."
+   },
+   "c": [
+    -149,
+    17
+   ],
+   "area_t": "park",
+   "area": "-"
+  },
+  {
+   "id": "small",
+   "n": "소운동장",
+   "r": 30,
+   "d": "풋살 한 판이면 저녁이 금방 간다.",
+   "en": {
+    "n": "Small Field",
+    "d": "One futsal match and the evening is gone."
+   },
+   "c": [
+    -420,
+    316
+   ],
+   "area": "목포대학교 소운동장"
+  },
+  {
+   "id": "town",
+   "n": "도림리 대학가",
+   "r": 40,
+   "d": "캠퍼스 서쪽 상점 거리. 김밥집, 치킨집, 카페가 학교 시간표에 맞춰 문을 연다.",
+   "en": {
+    "n": "Dorim-ri College Street",
+    "d": "The shop street west of campus. Gimbap, chicken and cafes open on the school timetable."
+   },
+   "c": [
+    -440,
+    20
+   ]
+  },
+  {
+   "id": "hill",
+   "n": "승달산 자락",
+   "r": 40,
+   "d": "캠퍼스 동쪽으로 이어지는 산자락. 올라서면 무안 들판이 넓게 보인다.",
+   "en": {
+    "n": "Foot of Seungdalsan",
+    "d": "Hills rising east of campus. From up here the Muan fields spread wide."
+   },
+   "c": [
+    600,
+    0
+   ],
+   "peak": [
+    250,
+    -700,
+    830,
+    700
+   ]
+  }
+ ],
+ "roles": [
+  {
+   "id": "fresh",
+   "icon": "🎒",
+   "n": "새내기",
+   "d": "입학 첫 주. 목포대 도림캠퍼스를 익힌다.",
+   "color": "#1a5fb4",
+   "xp": 150,
+   "en": {
+    "n": "Freshman",
+    "d": "Your first week. Learn the Dorim campus."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "서쪽 입구에서 출발하기",
+     "say": "입학 첫 주. 오늘은 지도 앱 없이 걸어 보기로 한다.",
+     "en": {
+      "t": "Start at the west entrance",
+      "say": "First week of school. Today you try walking without a map app."
+     }
+    },
+    {
+     "spot": "pond",
+     "t": "분수대에서 동기 기다리기",
+     "say": "분수대 앞이라고만 말했는데 다들 용케 찾아온다.",
+     "en": {
+      "t": "Wait for classmates at the fountain",
+      "say": "You only said 'by the fountain', yet everyone finds it."
+     }
+    },
+    {
+     "b": "생활과학대학",
+     "t": "생활과학대학 강의실 찾기(E)",
+     "say": "강의실 번호를 세 번 확인하고 들어갔다. 다행히 맞는 반이다.",
+     "en": {
+      "t": "Find your classroom in the College of Human Ecology (E)",
+      "say": "You check the room number three times. Right class, luckily."
+     }
+    },
+    {
+     "b": "도서관",
+     "t": "도서관에서 학생증 처음 찍어 보기(E)",
+     "say": "출입문이 삑 하고 열렸다. 이제 진짜 학생이 된 기분이다.",
+     "en": {
+      "t": "Tap your student ID at the library for the first time (E)",
+      "say": "The gate beeps open. Now it really feels like you're a student."
+     }
+    },
+    {
+     "b": "학생회관",
+     "t": "학생회관에서 동아리 홍보 전단 받기(E)",
+     "say": "전단을 다섯 장 받았는데 가입할 곳은 아직 못 정했다.",
+     "en": {
+      "t": "Pick up club flyers at the Student Union (E)",
+      "say": "Five flyers in hand, and you still can't decide which club to join."
+     }
+    },
+    {
+     "spot": "town",
+     "t": "대학가에서 첫 저녁 먹기",
+     "say": "김밥 한 줄과 떡볶이. 메뉴판 앞에서 오늘의 가장 큰 고민을 했다.",
+     "en": {
+      "t": "Grab your first dinner on college street",
+      "say": "Gimbap and tteokbokki. The menu board was the biggest decision of the day."
+     }
+    }
+   ]
+  },
+  {
+   "id": "grad",
+   "icon": "🔬",
+   "n": "대학원생",
+   "d": "논문 마감 주간. 실험실과 생활관 사이를 오간다.",
+   "color": "#5b3f8c",
+   "xp": 160,
+   "en": {
+    "n": "Grad Student",
+    "d": "Thesis deadline week. Back and forth between lab and dorm."
+   },
+   "steps": [
+    {
+     "b": "한울관",
+     "t": "한울관에서 노트북 챙겨 나오기(E)",
+     "say": "밤새 돌린 계산이 끝났다는 알림이 왔다. 발걸음이 빨라진다.",
+     "en": {
+      "t": "Grab your laptop at Hanul Hall (E)",
+      "say": "A notification says the overnight run finished. You walk faster."
+     }
+    },
+    {
+     "b": "공과대학 3호관(B20)",
+     "t": "공과대학 3호관 실험실 들르기(E)",
+     "say": "시료 라벨을 하나씩 맞춰 본다. 지난주 내가 쓴 글씨가 제일 알아보기 어렵다.",
+     "en": {
+      "t": "Check the lab in Engineering Bldg 3 (E)",
+      "say": "You match the sample labels one by one. Your own handwriting from last week is the hardest to read."
+     }
+    },
+    {
+     "b": "공동실험실습관",
+     "t": "공동실험실습관 장비 예약 확인(E)",
+     "say": "예약표에 내 이름이 있다. 오늘 밤은 기계가 내 편이다.",
+     "en": {
+      "t": "Check your equipment booking at the Joint Laboratory Building (E)",
+      "say": "Your name is on the booking sheet. Tonight the machine is on your side."
+     }
+    },
+    {
+     "spot": "hill",
+     "t": "승달산 자락에서 머리 식히기",
+     "say": "바람을 쐬니 막혔던 그래프 축 이름이 떠오른다.",
+     "en": {
+      "t": "Clear your head at the foot of Seungdalsan",
+      "say": "The wind helps. You finally think of what to call that graph axis."
+     }
+    }
+   ]
+  },
+  {
+   "id": "staff",
+   "icon": "🗂️",
+   "n": "교직원",
+   "d": "행사 날. 보이지 않는 곳에서 학교가 굴러가게 만든다.",
+   "color": "#2f6f4f",
+   "xp": 150,
+   "en": {
+    "n": "University Staff",
+    "d": "Event day. You keep the school running from behind the scenes."
+   },
+   "steps": [
+    {
+     "b": "목포대학교박물관",
+     "t": "박물관 특별전 준비 점검(E)",
+     "say": "유물 설명판의 맞춤법, 조명 각도, 비 올 때 관람 동선까지. 점검표가 세 장째다.",
+     "en": {
+      "t": "Check the museum's special exhibition (E)",
+      "say": "Spelling on the labels, lighting angles, a rainy-day route. The checklist is on page three."
+     }
+    },
+    {
+     "b": "정보종합센터",
+     "t": "정보종합센터에서 강의실 와이파이 점검 요청 받기(E)",
+     "say": "요청서가 세 장 쌓여 있다. 개강 주에는 늘 이렇다.",
+     "en": {
+      "t": "Pick up Wi-Fi check requests at the Information Center (E)",
+      "say": "Three requests are already waiting. Opening week is always like this."
+     }
+    },
+    {
+     "spot": "gate",
+     "t": "입구 안내판 확인",
+     "say": "방문객이 헤매지 않게 화살표 방향을 하나 고쳐 단다.",
+     "en": {
+      "t": "Check the entrance signs",
+      "say": "You fix one arrow so visitors won't get lost."
+     }
+    },
+    {
+     "spot": "field",
+     "t": "대운동장 무대 점검",
+     "say": "마이크 테스트, 하나 둘. 행사는 별일 없이 끝났다. 별일 없게 만드는 게 가장 큰 일이었다.",
+     "en": {
+      "t": "Check the stage on the main field",
+      "say": "Mic check, one, two. The event went off without a hitch. Making that happen was the real work."
+     }
+    },
+    {
+     "b": "체육관",
+     "t": "체육관 행사 의자 배치 확인(E)",
+     "say": "의자 줄이 반듯하다. 내일 행사는 걱정 없다.",
+     "en": {
+      "t": "Check the event seating in the Gymnasium (E)",
+      "say": "The rows of chairs are straight. Tomorrow's event will be fine."
+     }
+    }
+   ]
+  },
+  {
+   "id": "walker",
+   "icon": "👟",
+   "n": "저녁 산책객",
+   "d": "도림리 주민. 저녁마다 캠퍼스를 한 바퀴 돈다.",
+   "color": "#c0562b",
+   "xp": 140,
+   "en": {
+    "n": "Evening Walker",
+    "d": "A Dorim-ri neighbor who loops the campus every evening."
+   },
+   "steps": [
+    {
+     "spot": "town",
+     "t": "대학가에서 출발하기",
+     "say": "퇴근길에 운동화를 갈아 신고 캠퍼스 쪽으로 걷는다.",
+     "en": {
+      "t": "Set off from college street",
+      "say": "After work you change into sneakers and head for campus."
+     }
+    },
+    {
+     "spot": "pond",
+     "t": "분수대 한 바퀴",
+     "say": "물가에 비친 가로등 불빛이 흔들린다.",
+     "en": {
+      "t": "Circle the fountain",
+      "say": "Streetlights ripple on the water."
+     }
+    },
+    {
+     "spot": "small",
+     "t": "소운동장 지나기",
+     "say": "풋살 하는 학생들의 함성이 저녁 공기를 가른다.",
+     "en": {
+      "t": "Pass the small field",
+      "say": "Cheers from a futsal game cut through the evening air."
+     }
+    },
+    {
+     "spot": "field",
+     "t": "대운동장에서 마무리 걷기",
+     "say": "트랙 위로 해가 진다. 오늘도 만 보를 넘겼다.",
+     "en": {
+      "t": "Finish with laps on the main field",
+      "say": "The sun sets over the track. Ten thousand steps again today."
+     }
+    }
+   ]
+  }
+ ]
+}

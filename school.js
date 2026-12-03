@@ -1,0 +1,179 @@
+/* school.js: 이 저장소의 학교 설정. 엔진 파일은 지거국, 국립대 *-rpg 저장소가 같고 학교마다 다른 것은 이 파일, content/*.json, tools/site.json, campus.json 뿐이다.
+   campus.json 은 국립목포대학교 도림캠퍼스 OSM 지도(2026-12-03). start 는 목포대학교도로로 들어선 서쪽 입구. */
+window.SCHOOL = {
+ "id": "mokpo",
+ "short": [
+  "목포대",
+  "MNU"
+ ],
+ "full": [
+  "국립목포대학교",
+  "Mokpo National University"
+ ],
+ "campus": [
+  "도림캠퍼스",
+  "Dorim campus"
+ ],
+ "start": [
+  -480,
+  233
+ ],
+ "yaw": 2.28,
+ "titles": [
+  [
+   1,
+   "새내기",
+   "Freshman"
+  ],
+  [
+   3,
+   "캠퍼스 산책러",
+   "Campus Stroller"
+  ],
+  [
+   5,
+   "지도 장인",
+   "Campus Cartographer"
+  ],
+  [
+   8,
+   "분수대 벤치 단골",
+   "Fountain Bench Regular"
+  ],
+  [
+   12,
+   "도서관 단골",
+   "Library Regular"
+  ],
+  [
+   16,
+   "연구실 야행성",
+   "Lab Night Owl"
+  ],
+  [
+   20,
+   "졸업 프로젝트 생존자",
+   "Capstone Survivor"
+  ],
+  [
+   22,
+   "승달산 바람 맞은 사람",
+   "Seungdalsan Wind Rider"
+  ],
+  [
+   25,
+   "캠퍼스 안내자",
+   "Campus Guide"
+  ],
+  [
+   30,
+   "목포대 전설",
+   "MNU Legend"
+  ]
+ ],
+ "quests": [
+  {
+   "id": "museum",
+   "t": [
+    "박물관 찾아가기",
+    "Find the university museum"
+   ],
+   "rx": "박물관",
+   "goal": 1,
+   "xp": 60
+  },
+  {
+   "id": "eng",
+   "t": [
+    "공과대학 3호관 들르기",
+    "Drop by Engineering Bldg 3"
+   ],
+   "rx": "공과대학",
+   "goal": 1,
+   "xp": 50
+  },
+  {
+   "id": "lecture",
+   "t": [
+    "강의동 다섯 곳 둘러보기",
+    "Tour five lecture halls"
+   ],
+   "kind": "lecture",
+   "goal": 5,
+   "xp": 100
+  },
+  {
+   "id": "dorm",
+   "t": [
+    "생활관 세 곳 둘러보기",
+    "Tour three dorms"
+   ],
+   "kind": "dorm",
+   "goal": 3,
+   "xp": 80
+  },
+  {
+   "id": "pharm",
+   "t": [
+    "약학대학 들르기",
+    "Drop by the College of Pharmacy"
+   ],
+   "rx": "약학대학",
+   "goal": 1,
+   "xp": 50
+  },
+  {
+   "id": "lib",
+   "t": [
+    "도서관 찾아가기",
+    "Visit the library"
+   ],
+   "kind": "library",
+   "goal": 1,
+   "xp": 50
+  },
+  {
+   "id": "club",
+   "t": [
+    "학생회관과 체육관 찾기",
+    "Find the Student Union and the Gymnasium"
+   ],
+   "kind": "club",
+   "goal": 2,
+   "xp": 60
+  }
+ ],
+ "testBuilding": "생활과학대학"
+};
+document.documentElement.style.setProperty("--c1", "#0d398f");
+document.documentElement.style.setProperty("--c2", "#139383");
+/* school-mascot: 학교 색과 상징물(mascot.js, loading.js가 읽는다). 출처는 mascot.source */
+Object.assign(window.SCHOOL, {
+ "colors": {
+  "main": "#0d398f",
+  "accent": "#139383"
+ },
+ "mascot": {
+  "kind": "blob",
+  "hat": "horn",
+  "body": "#139383",
+  "accent": "#ffd54a",
+  "name": [
+   "목깨비",
+   "Mokkaebi"
+  ],
+  "about": [
+   "목깨비는 도서관 책이 학생들과 지식을 나누고 싶어 변한 도깨비예요. 지식의 별 별가와 바닷물 항아리를 데리고 다녀요.",
+   "Mokkaebi is a dokkaebi that started life as a library book and changed form to share knowledge, traveling with Byeolga the star and a jar of seawater."
+  ],
+  "source": "https://www.mokpo.ac.kr/www/2070/subview.do",
+  "emoji": "👹"
+ }
+});
+
+/* school-landmarks: 대표 랜드마크(campus-landmarks.js가 읽는다). 자리는 OSM 노드와 길, 모양은 공개 자료 설명을 보고 단순화한 것 */
+window.SCHOOL.landmarks = [
+ {"id": "gate", "kind": "gate", "style": "arch", "at": [-480, 233], "name": ["목포대학교 정문", "MNU Main Gate"], "plate": ["국립목포대학교", "MOKPO NATIONAL UNIVERSITY"], "about": ["목포대학교 정문. 학교 이름판 아래로 오늘도 많은 사람이 드나들어요.", "MNU Main Gate. Plenty of people pass under the school sign every day."]},
+ {"id": "fountain", "kind": "fountain", "at": [-230.2, -25.5], "name": ["분수대", "Fountain"], "about": ["연못 가운데 분수대. 쉬는 시간에 한 바퀴 돌기 좋아요.", "The fountain in the pond, nice for a lap between classes."], "r": 4},
+ {"id": "mascot", "kind": "animal", "at": [-420, 200]}
+];
