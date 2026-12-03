@@ -141,6 +141,16 @@ window.SCHOOL = {
    "kind": "club",
    "goal": 2,
    "xp": 60
+  },
+  {
+   "id": "labs",
+   "t": [
+    "연구동 3곳 들여다보기",
+    "Peek into 3 research buildings"
+   ],
+   "kind": "lab",
+   "goal": 3,
+   "xp": 90
   }
  ],
  "testBuilding": "생활과학대학"
