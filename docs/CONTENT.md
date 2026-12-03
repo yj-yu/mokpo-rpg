@@ -8,5 +8,8 @@
 | 건물 모양, 길, 운동장, 분수대, 상점, 버스 정류장, 박물관, 한울관, 공과대학 3호관(B20), 생활과학대학 이름 | OpenStreetMap (© OpenStreetMap contributors, ODbL), 캠퍼스 경계 way 469063075 |
 | 지형 | Mapzen Terrain Tiles on AWS |
 | 승달산 | OSM 승달산길과 지형 고도(캠퍼스 동쪽으로 높아짐) |
+| 1981년 도림 이전 계획 확정, 1982년 이전 시작, 교시 창조 덕의 봉사, 2026년 3월 전남도립대 통합 | 한국민족문화대백과사전 「목포대학교」 https://encykorea.aks.ac.kr/Article/E0018730 (2026-12-03 확인) |
+| 박물관 1986년 이전, 2000년 건물 완공(지상 3층 지하 1층), 해남 군곡리 패총 발굴 1986~1988과 2003년 사적, 옹관 전시실 | 한국민족문화대백과사전 「국립목포대학교 박물관」 https://encykorea.aks.ac.kr/Article/E0069257 (2026-12-03 확인) |
+| 2026년 4월 박물관 재개관, 새 이름 MCCA와 학내 공모, 로비 약 15m 용 연필화 | 트윅24 2026-04-23 https://www.twig24.com/news/local_govern/news_local/2026/04/23/20260423500116 |
 
 OSM에 이름이 없는 캠퍼스 안 건물 35채는 `tools/name_generic.py`가 '강의동 N', '생활관 N' 같은 임시 이름을 붙였다(`gen: 1`). 진짜 이름을 공개 자료로 확인하면 `tools/site.json`의 `overrides_osm`(osm id → {n, en})에 적고 다시 만든다.
