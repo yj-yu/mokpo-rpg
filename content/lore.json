@@ -1,0 +1,28 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {"t": "이름은 목포대인데 캠퍼스는 무안에 있어요. 친구들한테 매번 설명해요.", "en": "It's called Mokpo but the campus is in Muan. I explain that to friends every time."},
+  {"t": "청계캠퍼스라고도 불러요. 도림이든 청계든 여기 맞아요.", "en": "Some call it the Cheonggye campus. Dorim or Cheonggye, you're in the right place."},
+  {"t": "동쪽으로 승달산 자락이 이어져요. 아침 안개 걸리면 그림 같아요.", "en": "The foothills of Seungdalsan run off to the east. With morning mist on them, it's like a painting."},
+  {"t": "서쪽 입구 너머가 도림리 대학가예요. 저녁은 거의 거기서 해결해요.", "en": "Past the west entrance is the Dorim-ri college strip. That's where most of my dinners happen."},
+  {"t": "학교 색이 초록과 파랑이래요. 산이랑 바다 색을 둘 다 챙긴 느낌이에요.", "en": "The school colors are green and blue. Feels like they took both the hills and the sea."},
+  {"t": "축제 설레제 때는 동네 분들도 같이 와서 캠퍼스가 북적여요.", "en": "During the Seollae festival, neighbors join in and campus gets crowded."},
+  {"t": "올해 개교 80주년이었대요. 사범학교에서 여기까지 왔다니 대단해요.", "en": "The school turned 80 this year. Quite a journey from a teachers' school."},
+  {"t": "예전 사범학교는 섬마을 학교 선생님을 많이 길러 냈대요. 바다 학교다워요.", "en": "The old normal school trained many teachers for island schools. Fitting for a seaside school."},
+  {"t": "목포 시내까진 버스 타고 꽤 가요. 시간표 놓치면 하루가 꼬여요.", "en": "Downtown Mokpo is a fair bus ride away. Miss the timetable and your whole day tangles."},
+  {"t": "바람이 세게 부는 날이 많아요. 우산은 접는 게 아니라 뒤집히는 거예요.", "en": "Lots of windy days here. Umbrellas don't fold, they flip inside out."},
+  {"t": "도서문화연구원은 해마다 섬 하나를 골라 조사한대요. 저도 따라가 보고 싶어요.", "en": "The Island Culture Institute picks one island a year to study. I'd love to tag along."},
+  {"t": "교시가 창조, 덕의, 봉사래요. 덕의는 줄 설 때 새치기 안 하는 걸로 실천 중이에요.", "en": "The guiding words are Creativity, Virtue, Service. I practice virtue by not cutting in line."},
+  {"t": "시험 기간엔 캠퍼스가 너무 조용해서 새소리가 크게 들려요.", "en": "During exams it's so quiet you can hear the birds loud and clear."},
+  {"t": "강의동이 1부터 5까지 있어요. 번호 헷갈리면 지각 확정이에요.", "en": "Lecture halls go from 1 to 5. Mix up the number and you're definitely late."}
+ ],
+ "near": [
+  {"rx": "박물관", "t": "박물관이 새로 단장하고 MCCA라는 이름을 얻었어요. 로비 용 그림 꼭 봐요.", "en": "The museum got a makeover and a new name, MCCA. Don't miss the dragon drawing in the lobby."},
+  {"rx": "박물관", "t": "박물관 안엔 큰 독무덤이 시대 순으로 놓여 있어요. 생각보다 훨씬 커요.", "en": "Inside the museum, big jar coffins are lined up by era. They're much bigger than you'd think."},
+  {"rx": "^도서관$", "t": "도서관은 시험 기간에 자리 맡기 전쟁이에요. 가방이 먼저 출근해요.", "en": "The library is a battle for seats during exams. Bags clock in before their owners."},
+  {"rx": "학생생활관|BTL생활관", "t": "생활관 사는 친구들은 1교시도 여유로워요. 부러워요.", "en": "Friends in the dorms take first period easy. I'm jealous."},
+  {"rx": "70주년기념관", "t": "70주년기념관이에요. 이제 80주년도 지났으니 다음 기념관도 생기려나요.", "en": "That's the 70th Anniversary Hall. With the 80th now past, maybe another one's coming."},
+  {"rx": "학생회관", "t": "학생회관 앞은 동아리 모집철에 테이블이 줄지어 서요.", "en": "Club recruitment season fills the front of the Student Center with tables."},
+  {"rx": "스포츠센터|체육관", "t": "운동하고 나오면 승달산 바람이 땀을 금방 식혀 줘요.", "en": "After a workout, the breeze off Seungdalsan cools you down fast."}
+ ]
+}
