@@ -2,12 +2,36 @@
  "note": "공개 자료로 확인한 사실만. 실존 인물 이름 금지. 출처는 docs/CONTENT.md. 각 항목에 en.",
  "facts": [
   {
-   "t": "이름은 목포대지만 본캠퍼스는 전남 무안군 청계면에 있다.",
-   "en": "Despite the name, the main campus is in Cheonggye-myeon, Muan County, South Jeolla."
+   "t": "이름은 목포대지만 본캠퍼스인 도림캠퍼스는 무안군 청계면에 있다. 그래서 청계캠퍼스라고도 부른다.",
+   "en": "Despite the name, the main Dorim campus is in Cheonggye-myeon, Muan County. Some call it the Cheonggye campus."
   },
   {
-   "t": "캠퍼스 둘레로 무안의 너른 들판과 낮은 산이 펼쳐진다.",
-   "en": "Wide Muan farmland and low hills spread around campus."
+   "t": "시작은 1946년 문을 연 목포사범학교. 초등 선생님을 길러 내던 학교였다.",
+   "en": "It began in 1946 as Mokpo Normal School, which trained elementary school teachers."
+  },
+  {
+   "t": "1979년 4년제 목포대학이 되었고, 1990년 종합대학 목포대학교로 이름을 바꿨다.",
+   "en": "It became the four-year Mokpo College in 1979 and the comprehensive Mokpo National University in 1990."
+  },
+  {
+   "t": "2023년 국립학교 설치령이 바뀌면서 교명 앞에 '국립'이 붙었다.",
+   "en": "In 2023 a decree change added 'National' to the front of the Korean name."
+  },
+  {
+   "t": "학교 전용 색은 초록과 파랑. 화면 위 막대 색도 거기서 따왔다.",
+   "en": "The school colors are green and blue. The bars on this screen borrow them."
+  },
+  {
+   "t": "음악과와 미술학과는 원래 목포 시내 캠퍼스에 있다가 도림캠퍼스에 예술관을 새로 지어 옮겨 왔다.",
+   "en": "Music and Fine Arts used to be at the Mokpo city campus until a new arts building on Dorim campus brought them over."
+  },
+  {
+   "t": "대학본부, 중앙도서관, 박물관, 학생생활관, 학생회관이 모두 이 도림캠퍼스에 모여 있다.",
+   "en": "The administration, central library, museum, dorms and student center are all here on Dorim campus."
+  },
+  {
+   "t": "캠퍼스 동쪽은 승달산 자락으로 이어지고, 서쪽 입구 너머로는 도림리 대학가가 있다.",
+   "en": "The campus runs up into the Seungdalsan hills to the east, with the Dorim-ri college street past the west entrance."
   }
  ],
  "kind": {

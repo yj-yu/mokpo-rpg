@@ -1,5 +1,5 @@
 /* school.js: 이 저장소의 학교 설정. 엔진 파일은 지거국, 국립대 *-rpg 저장소가 같고 학교마다 다른 것은 이 파일, content/*.json, tools/site.json, campus.json 뿐이다.
-   지금 campus.json 과 start 는 공용 뼈대(경북대 지도)를 임시로 쓴다. 실제 캠퍼스 지도를 맞출 때 start, yaw, quests 를 함께 바꾼다. */
+   campus.json 은 국립목포대학교 도림캠퍼스 OSM 지도(2026-12-03). start 는 목포대학교도로로 들어선 서쪽 입구. */
 window.SCHOOL = {
  "id": "mokpo",
  "short": [
@@ -15,10 +15,10 @@ window.SCHOOL = {
   "Dorim campus"
  ],
  "start": [
-  320,
-  581
+  -480,
+  233
  ],
- "yaw": -2.567,
+ "yaw": 2.28,
  "titles": [
   [
    1,
@@ -37,8 +37,8 @@ window.SCHOOL = {
   ],
   [
    8,
-   "연못 벤치 단골",
-   "Pond Bench Regular"
+   "분수대 벤치 단골",
+   "Fountain Bench Regular"
   ],
   [
    12,
@@ -56,6 +56,11 @@ window.SCHOOL = {
    "Capstone Survivor"
   ],
   [
+   22,
+   "승달산 바람 맞은 사람",
+   "Seungdalsan Wind Rider"
+  ],
+  [
    25,
    "캠퍼스 안내자",
    "Campus Guide"
@@ -68,44 +73,34 @@ window.SCHOOL = {
  ],
  "quests": [
   {
-   "id": "lib",
+   "id": "museum",
    "t": [
-    "도서관 찾아가기",
-    "Visit the library"
+    "박물관 찾아가기",
+    "Find the university museum"
    ],
-   "kind": "library",
+   "rx": "박물관",
    "goal": 1,
-   "xp": 50
-  },
-  {
-   "id": "lab",
-   "t": [
-    "연구동 세 곳 둘러보기",
-    "Visit three research buildings"
-   ],
-   "kind": "lab",
-   "goal": 3,
-   "xp": 100
-  },
-  {
-   "id": "food",
-   "t": [
-    "식당과 카페 두 곳 찾기",
-    "Find two places to eat"
-   ],
-   "kind": "food",
-   "goal": 2,
    "xp": 60
   },
   {
-   "id": "club",
+   "id": "eng",
    "t": [
-    "학생회관이나 체육관 들르기",
-    "Drop by the student center or gym"
+    "공과대학 3호관 들르기",
+    "Drop by Engineering Bldg 3"
    ],
-   "kind": "club",
+   "rx": "공과대학",
    "goal": 1,
    "xp": 50
+  },
+  {
+   "id": "lecture",
+   "t": [
+    "강의동 다섯 곳 둘러보기",
+    "Tour five lecture halls"
+   ],
+   "kind": "lecture",
+   "goal": 5,
+   "xp": 100
   },
   {
    "id": "dorm",
@@ -116,9 +111,29 @@ window.SCHOOL = {
    "kind": "dorm",
    "goal": 3,
    "xp": 80
+  },
+  {
+   "id": "lib",
+   "t": [
+    "도서관 찾아가기",
+    "Visit the library"
+   ],
+   "kind": "library",
+   "goal": 1,
+   "xp": 50
+  },
+  {
+   "id": "food",
+   "t": [
+    "식당과 카페 두 곳 찾기",
+    "Find two places to eat"
+   ],
+   "kind": "food",
+   "goal": 2,
+   "xp": 60
   }
  ],
- "testBuilding": "본관"
+ "testBuilding": "생활과학대학"
 };
-document.documentElement.style.setProperty("--c1", "#003a8c");
-document.documentElement.style.setProperty("--c2", "#00a29a");
+document.documentElement.style.setProperty("--c1", "#0d398f");
+document.documentElement.style.setProperty("--c2", "#139383");

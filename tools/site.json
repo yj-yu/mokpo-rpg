@@ -1,25 +1,24 @@
 {
- "_note": "임시: 공용 뼈대(경북대 대구캠퍼스) 지도 설정. 실제 캠퍼스로 맞출 때 name, origin, bbox, campus_way 를 바꾸고 fetch_osm.py, build_campus.py 를 다시 돌린다.",
  "school": "국립목포대학교",
  "school_en": "Mokpo National University",
- "name": "경북대학교 대구캠퍼스",
- "name_en": "Kyungpook National University, Daegu campus",
+ "name": "국립목포대학교 도림캠퍼스",
+ "name_en": "Mokpo National University, Dorim campus",
  "origin": [
-  128.6104,
-  35.8905
+  126.4377,
+  34.9103
  ],
  "bbox": [
-  128.5999,
-  35.8815,
-  128.6208,
-  35.8994
+  126.4285,
+  34.903,
+  126.447,
+  34.9175
  ],
  "tiles": [
   3,
   3
  ],
  "campus_relation": null,
- "campus_way": 224705986,
+ "campus_way": 469063075,
  "kinds": [
   [
    "dorm",
@@ -46,5 +45,16 @@
    "연구|실험|센터|온실|institute|lab"
   ]
  ],
- "overrides": {}
+ "overrides": {},
+ "overrides_osm": {
+  "893984993": {
+   "en": "Hanul Hall"
+  },
+  "533296046": {
+   "en": "College of Engineering Bldg 3 (B20)"
+  },
+  "893989885": {
+   "en": "College of Human Ecology"
+  }
+ }
 }
