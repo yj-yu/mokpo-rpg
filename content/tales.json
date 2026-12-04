@@ -492,5 +492,20 @@
     ]
    }
   }
- ]
+ ],
+ "clubs": [
+ null,
+ null,
+ null,
+ null,
+ {
+  "n": "과학기술 동아리 M.R.C",
+  "d": "이공계 과학기술동아리 지원사업에 뽑혔고 대학벤처동아리 경진대회에서 최우수상을 받았다. 천막 안에 납땜 냄새가 난다.",
+  "en": {
+   "n": "M.R.C science and tech club",
+   "d": "Picked for a national student science club grant and winner of the top prize at a university venture club contest. The tent smells of solder."
+  }
+ },
+ null
+]
 }
