@@ -200,5 +200,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus l
   ] }, window.SCHOOL.shuttle || {});
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["낙지비빔밥", "Octopus bibimbap", "🐙", 1.16, 140], ["민어탕", "Croaker soup", "🍲", 1.12, 190]];
-// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 공개 자료(학교 누리집, 위키백과, 아시아경제 2021 지식정보센터 리모델링 기사)에서 외벽 재료 묘사는 찾지 못함. 도림캠퍼스는 90년대 이전 건물이 많아 콘크리트와 벽돌을 섞고, 리모델링한 도서관과 새 기념관만 이름으로 정함
-window.SCHOOL.facades = { mix: { ribbon: .45, brick: .4, glass: .1, stone: .05 }, names: [["^도서관$","glass"], ["70주년기념관|대외협력관","glass"], ["목포대학교박물관","stone"], ["약학대학","glass"], ["학생회관|교수회관","ribbon"], ["부속공장|체육관|스포츠센터","ribbon"], ["^강의동","ribbon"]] };
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 공개 자료(학교 누리집, 위키백과, 아시아경제 2021 지식정보센터 리모델링 기사)에서 외벽 재료 묘사는 찾지 못함. 도림캠퍼스는 90년대 이전 건물이 많아 콘크리트와 벽돌을 섞고, 리모델링한 도서관과 새 기념관만 이름으로 정함 로드뷰(2026-12-04): 공과대학 1호관은 짙은 밤색 벽돌 5층에 층마다 흰 콘크리트 띠, 세로 유리 계단창.
+window.SCHOOL.facades = { mix: {brick:.6, ribbon:.25, stone:.08, glass:.07}, names: [["^도서관$","glass"], ["70주년기념관|대외협력관","glass"], ["목포대학교박물관","stone"], ["약학대학","glass"], ["학생회관|교수회관","ribbon"], ["부속공장|체육관|스포츠센터","ribbon"], ["^강의동","ribbon"]], tint: {brick:"#ffffff"}, brick: "#6f4c3e" };
