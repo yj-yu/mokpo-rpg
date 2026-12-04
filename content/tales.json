@@ -221,13 +221,15 @@
    "icon": "🎀",
    "n": "초록 파랑 리본",
    "d": "학교 색 초록과 파랑을 꼰 리본. 산과 바다를 같이 챙긴 색이다.",
+   "h": "물줄기가 솟는 약속 장소 둘레",
    "at": {
     "area": "^분수대$",
     "spot": "pond"
    },
    "en": {
     "n": "Green and blue ribbon",
-    "d": "A ribbon twisting the school colors, green and blue, mountains and sea together."
+    "d": "A ribbon twisting the school colors, green and blue, mountains and sea together.",
+    "h": "Around the meeting spot where water leaps up"
    }
   },
   {
@@ -235,12 +237,14 @@
    "icon": "🖍️",
    "n": "사범학교 분필",
    "d": "섬마을 교실로 떠난 선생님들이 쓰던 분필 한 토막.",
+   "h": "선생님을 길러 내는 단과대학 앞",
    "at": {
     "near": "^사범대학$"
    },
    "en": {
     "n": "Normal school chalk",
-    "d": "A stub of chalk like the ones teachers carried to island classrooms."
+    "d": "A stub of chalk like the ones teachers carried to island classrooms.",
+    "h": "Outside the college that trains teachers"
    }
   },
   {
@@ -248,12 +252,14 @@
    "icon": "🗺️",
    "n": "올해의 섬 지도",
    "d": "해마다 섬 하나를 골라 함께 조사하는 도서문화연구원의 지도 한 장.",
+   "h": "책이 가장 많이 모인 건물 근처",
    "at": {
     "near": "^도서관$"
    },
    "en": {
     "n": "Island of the year map",
-    "d": "A map from the island culture institute, which picks one island to study together every year."
+    "d": "A map from the island culture institute, which picks one island to study together every year.",
+    "h": "Near the building with the most books"
    }
   },
   {
@@ -261,12 +267,14 @@
    "icon": "🏺",
    "n": "작은 옹관 모형",
    "d": "영산강 독무덤을 손바닥만 하게 줄인 모형.",
+   "h": "옛 독무덤이 줄지어 선 건물",
    "at": {
     "near": "^목포대학교박물관$"
    },
    "en": {
     "n": "Tiny jar coffin model",
-    "d": "A palm sized model of a Yeongsan River jar coffin."
+    "d": "A palm sized model of a Yeongsan River jar coffin.",
+    "h": "The building where old burial jars stand in a row"
    }
   },
   {
@@ -274,12 +282,14 @@
    "icon": "🐚",
    "n": "조개더미 조개껍데기",
    "d": "박물관이 발굴한 해남 군곡리 조개더미에서 온 듯한 조개껍데기. 그 유적은 2003년 국가 사적이 되었다.",
+   "h": "나무 그늘이 드리운 쉼터 어딘가",
    "at": {
     "spot": "park"
    },
    "en": {
     "n": "Shell mound shell",
-    "d": "A shell like those from the Gungok-ri shell mound in Haenam the museum excavated, a national historic site since 2003."
+    "d": "A shell like those from the Gungok-ri shell mound in Haenam the museum excavated, a national historic site since 2003.",
+    "h": "Somewhere in a shady little park"
    }
   },
   {
@@ -287,12 +297,14 @@
    "icon": "✏️",
    "n": "용 그린 연필",
    "d": "로비의 15m 용을 그리다 닳은 연필이라는 소문이 있다.",
+   "h": "고개 들면 큰 용이 내려다보는 로비",
    "at": {
     "near": "^목포대학교박물관$"
    },
    "en": {
     "n": "Dragon pencil",
-    "d": "Rumored to be worn down drawing the 15 meter lobby dragon."
+    "d": "Rumored to be worn down drawing the 15 meter lobby dragon.",
+    "h": "A lobby where a huge dragon looks down at you"
    }
   },
   {
@@ -300,12 +312,14 @@
    "icon": "🐄",
    "n": "소 발자국 돌",
    "d": "승달산 목우암 이야기 속 소 발자국을 닮은 돌.",
+   "h": "캠퍼스 동쪽 산자락으로 오르는 길",
    "at": {
     "spot": "hill"
    },
    "en": {
     "n": "Hoofprint stone",
-    "d": "A stone with marks like the cow's hoofprints in the Mogu-am story."
+    "d": "A stone with marks like the cow's hoofprints in the Mogu-am story.",
+    "h": "On the slope rising east of campus"
    }
   },
   {
@@ -313,12 +327,14 @@
    "icon": "🎟️",
    "n": "YOU FESTIVAL 팔찌",
    "d": "분수대 축제 입장 팔찌. 동네 분들도 같이 찼다.",
+   "h": "동아리 테이블이 줄지어 서는 건물 앞",
    "at": {
     "near": "^학생회관$"
    },
    "en": {
     "n": "YOU FESTIVAL band",
-    "d": "A wristband from the fountain festival. Neighbors wore them too."
+    "d": "A wristband from the fountain festival. Neighbors wore them too.",
+    "h": "Outside the building where club tables line up"
    }
   },
   {
@@ -326,12 +342,14 @@
    "icon": "🎂",
    "n": "80주년 배지",
    "d": "1946년에서 2026년까지, 80번째 생일 배지.",
+   "h": "지난 생일 숫자를 이름에 단 기념관",
    "at": {
     "near": "^70주년기념관$"
    },
    "en": {
     "n": "80th anniversary badge",
-    "d": "1946 to 2026: an 80th birthday badge."
+    "d": "1946 to 2026: an 80th birthday badge.",
+    "h": "The hall named after a past birthday"
    }
   },
   {
@@ -339,12 +357,14 @@
    "icon": "🔢",
    "n": "강의동 번호표",
    "d": "강의동은 1부터 5까지. 번호 헷갈리면 지각 확정이다.",
+   "h": "숫자 1이 붙은 강의 건물 곁",
    "at": {
     "near": "^강의동 1$"
    },
    "en": {
     "n": "Lecture hall number",
-    "d": "Lecture halls go 1 through 5. Mix them up and you're late, guaranteed."
+    "d": "Lecture halls go 1 through 5. Mix them up and you're late, guaranteed.",
+    "h": "Beside the lecture building numbered one"
    }
   },
   {
@@ -352,12 +372,14 @@
    "icon": "🍙",
    "n": "대학가 김밥 한 줄",
    "d": "도림리 대학가에서 산 김밥. 강의 사이 십 분이면 충분하다.",
+   "h": "서쪽 입구 밖 가게 골목",
    "at": {
     "spot": "town"
    },
    "en": {
     "n": "College street gimbap",
-    "d": "A gimbap roll from Dorim-ri. Ten minutes between classes is plenty."
+    "d": "A gimbap roll from Dorim-ri. Ten minutes between classes is plenty.",
+    "h": "The shop street outside the west gate"
    }
   }
  ],
@@ -378,6 +400,10 @@
     "1963년 문 닫을 때까지 2,426명이 교단에 섰어요. 그 숫자 하나하나가 교실 하나예요.",
     "분필 한 토막 떨어뜨렸는데, 혹시 보면 챙겨 가요. 칠판 앞에 설 날이 올지 모르잖아요."
    ],
+   "after": [
+    "70주년기념관까지 왔네요. 다음엔 목포 앞바다 섬에도 가 봐요. 어느 섬 학교엔 우리 동문이 가르친 교실이 있었을 거예요.",
+    "저는 첫 부임지로 가는 배에서 멀미를 세 번 했어요. 그래도 아이들 얼굴 보니까 다 잊었지요."
+   ],
    "en": {
     "n": "Island classroom alumnus",
     "role": "An alumnus of Mokpo Normal School who taught on island schools",
@@ -386,6 +412,10 @@
      "Early on, even elementary teachers for Jeju came from here. Taking a boat to your first post was normal.",
      "By the time it closed in 1963, 2,426 people had gone on to teach. Each one of those is a classroom.",
      "I dropped a piece of chalk. Take it if you see it. You may stand at a blackboard one day."
+    ],
+    "after": [
+     "You made it to the 70th Anniversary Hall. Next time, visit the islands off Mokpo. Some island school out there had a classroom one of our alumni taught in.",
+     "On the boat to my first posting I got seasick three times. One look at the kids and I forgot all about it."
     ]
    }
   },
@@ -406,6 +436,10 @@
     "초록이랑 파랑 꼰 리본 하나 떨어졌던데, 학교 색이야. 산하고 바다.",
     "저녁엔 도림리 대학가까지 걸어가 봐. 축제 날엔 거기까지 캠퍼스야."
    ],
+   "after": [
+    "대학가까지 다 걸었구나. 축제 날엔 그 길에도 불이 켜져서 캠퍼스가 동네까지 이어져 보여.",
+    "6월에 다시 와. 분수대에서 만나자고 하면 아무도 안 헤매니까."
+   ],
    "en": {
     "n": "Fountain festival planner",
     "role": "A student sketching booth spots around the fountain",
@@ -414,6 +448,10 @@
      "In June 2025, YOU FESTIVAL took over this circle: booths, food trucks, even a faculty choir stage.",
      "Someone dropped a green and blue ribbon. School colors, for the mountains and the sea.",
      "In the evening, walk to the Dorim-ri college street. On festival days, that's campus too."
+    ],
+    "after": [
+     "You walked all the way to the college strip. On festival nights that street lights up too, and campus seems to run right into town.",
+     "Come back in June. Say 'meet at the fountain' and nobody gets lost."
     ]
    }
   },
@@ -457,6 +495,10 @@
     "안쪽엔 영산강 유역의 큰 독무덤이 시대 순서대로 서 있어요. 하나씩 보면 시간이 걸어가는 것 같아요.",
     "그 용을 그리다 닳은 연필이 어디 있다는 소문도 있어요. 믿거나 말거나요."
    ],
+   "after": [
+    "승달산 자락까지 다녀왔군요. 산을 보고 와서 용 그림을 다시 보면 꼬리가 산줄기처럼 보여요.",
+    "다음엔 안쪽 독무덤 전시실을 천천히 걸어 봐요. 한 바퀴에 몇백 년씩 지나가요."
+   ],
    "en": {
     "n": "MCCA lobby guide",
     "role": "A volunteer student who introduces the dragon drawing in the museum lobby",
@@ -465,6 +507,10 @@
      "When it was renewed for the 80th anniversary in April 2026, a campus contest gave it the name MCCA.",
      "Inside, the great jar burials of the Yeongsan River basin stand in time order. It's like watching time walk past.",
      "Rumor says the pencil worn down drawing that dragon is lying around somewhere. Believe it or not."
+    ],
+    "after": [
+     "You went all the way to the Seungdalsan foothills. Look at the dragon again after seeing the mountain and its tail looks like a ridge.",
+     "Next time, walk slowly through the burial jar gallery inside. Each lap covers a few hundred years."
     ]
    }
   },

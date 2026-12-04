@@ -31,3 +31,5 @@ OSM에 이름이 없는 캠퍼스 안 건물 35채는 `tools/name_generic.py`가
 | 2025 YOU FESTIVAL 6월 4~5일 도림캠퍼스 분수대 일원, 체험 부스, 푸드트럭, 교수합창단 공연, 지역 주민 함께 | 중앙이뉴스 https://www.joongangenews.com/news/articleView.html?idxno=424341 |
 | 승달산 한자 표기 僧達山 | 한국민족문화대백과 「총지사」 https://encykorea.aks.ac.kr/Article/E0057152 |
 | 승달산 목우암, 꿈에 본 소와 바위 발자국 설화 | 한국민족문화대백과 「승달산 목우암」 https://encykorea.aks.ac.kr/Article/E0018660 |
+- 행사: 국립목포대 6월 대학축제 설레제(2026년 6월 1~2일, 주민과 함께) https://m.go.seoul.co.kr/news/publicnews/2026/05/27/20260527500019
+- 응원단: 공개 자료(학교 홈페이지, 언론)에서 이름을 확인하지 못해 응원단(cheer)은 넣지 않았다(2026-12-04). 행사는 lore.json seasons에 있고 출처는 위 표.
