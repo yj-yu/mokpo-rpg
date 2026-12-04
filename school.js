@@ -183,7 +183,7 @@ Object.assign(window.SCHOOL, {
 
 /* school-landmarks: 대표 랜드마크(campus-landmarks.js가 읽는다). 자리는 OSM 노드와 길, 모양은 공개 자료 설명을 보고 단순화한 것 */
 window.SCHOOL.landmarks = [
- {"id": "gate", "kind": "gate", "style": "arch", "at": [-480, 233], "name": ["목포대학교 정문", "MNU Main Gate"], "plate": ["국립목포대학교", "MOKPO NATIONAL UNIVERSITY"], "about": ["목포대학교 정문. 학교 이름판 아래로 오늘도 많은 사람이 드나들어요.", "MNU Main Gate. Plenty of people pass under the school sign every day."]},
+ {"id": "gate", "kind": "gate", "style": "parts", "at": [-600, 264], "name": ["목포대학교 정문", "MNU Main Gate"], "plate": ["국립목포대학교", "MOKPO NATIONAL UNIVERSITY"], "about": ["회전교차로 옆 입구에 밝은 회색 화강석 탑이 두 개씩 붙어 서 있고 흰 띠판에 학교 이름이 있어요. 진입 차로 위에는 둥근 금속 차양이 덮여 있어요.", "By the roundabout, light grey granite towers stand in pairs with the name on a white band, and curved metal canopies cover the entry lanes."], "w": 12, "parts": [{"t": "box", "s": [2, 11, 2], "p": [9, 5.5, 0], "c": "#c3c2bd", "m": 1}, {"t": "box", "s": [2, 9, 2], "p": [11.1, 4.5, 0], "c": "#b5b4af", "m": 1}, {"t": "box", "s": [4.7, 0.9, 2.3], "p": [10.05, 5.2, 0], "c": "#ecebe6", "m": 1}, {"t": "plate", "s": [4, 0.6], "p": [10.05, 5.2, 1.17], "m": 1, "bg": "#ecebe6", "fg": "#1e3a6a"}, {"t": "arc", "s": [3.4, 0.15, 6, 140], "p": [3.6, 3.8, 0], "c": "#b9bfc4", "m": 1}, {"t": "cyl", "s": [0.12, 0.12, 3.8, 6], "p": [0.9, 1.9, -2.7], "c": "#8a9096", "m": 1, "rep": [2, 5.4, 0, 0]}, {"t": "cyl", "s": [0.12, 0.12, 3.8, 6], "p": [0.9, 1.9, 2.7], "c": "#8a9096", "m": 1, "rep": [2, 5.4, 0, 0]}]},
  {"id": "fountain", "kind": "fountain", "at": [-230.2, -25.5], "name": ["분수대", "Fountain"], "about": ["연못 가운데 분수대. 쉬는 시간에 한 바퀴 돌기 좋아요.", "The fountain in the pond, nice for a lap between classes."], "r": 4},
  {"id": "mascot", "kind": "animal", "at": [-420, 200]}
 ];
