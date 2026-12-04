@@ -14,7 +14,11 @@
   {"t": "도서문화연구원은 해마다 섬 하나를 골라 조사한대요. 저도 따라가 보고 싶어요.", "en": "The Island Culture Institute picks one island a year to study. I'd love to tag along."},
   {"t": "교시가 창조, 덕의, 봉사래요. 덕의는 줄 설 때 새치기 안 하는 걸로 실천 중이에요.", "en": "The guiding words are Creativity, Virtue, Service. I practice virtue by not cutting in line."},
   {"t": "시험 기간엔 캠퍼스가 너무 조용해서 새소리가 크게 들려요.", "en": "During exams it's so quiet you can hear the birds loud and clear."},
-  {"t": "강의동이 1부터 5까지 있어요. 번호 헷갈리면 지각 확정이에요.", "en": "Lecture halls go from 1 to 5. Mix up the number and you're definitely late."}
+  {"t": "강의동이 1부터 5까지 있어요. 번호 헷갈리면 지각 확정이에요.", "en": "Lecture halls go from 1 to 5. Mix up the number and you're definitely late."},
+  {"t": "무안공항이 가까워서 비행기가 낮게 지나갈 때가 있어요. 그때마다 다들 하늘을 봐요.", "en": "Muan Airport is close, so sometimes a plane passes low overhead. Everyone looks up every time."},
+  {"t": "겨울에 서해 쪽에서 눈구름이 오면 캠퍼스가 하룻밤 새 하얘져요.", "en": "When snow clouds roll in from the West Sea in winter, campus turns white overnight."},
+  {"t": "무안은 양파랑 황토가 유명해요. 집에 갈 때 양파 한 망 들고 가는 친구도 있어요.", "en": "Muan is famous for onions and red clay. Some friends go home carrying a whole sack of onions."},
+  {"t": "목포 시내 가면 바다 냄새부터 나요. 캠퍼스에선 산 냄새, 시내에선 바다 냄새예요.", "en": "In downtown Mokpo the sea air hits you first. Campus smells of hills, downtown smells of the sea."}
  ],
  "near": [
   {"rx": "박물관", "t": "박물관이 새로 단장하고 MCCA라는 이름을 얻었어요. 로비 용 그림 꼭 봐요.", "en": "The museum got a makeover and a new name, MCCA. Don't miss the dragon drawing in the lobby."},
@@ -23,7 +27,18 @@
   {"rx": "학생생활관|BTL생활관", "t": "생활관 사는 친구들은 1교시도 여유로워요. 부러워요.", "en": "Friends in the dorms take first period easy. I'm jealous."},
   {"rx": "70주년기념관", "t": "70주년기념관이에요. 이제 80주년도 지났으니 다음 기념관도 생기려나요.", "en": "That's the 70th Anniversary Hall. With the 80th now past, maybe another one's coming."},
   {"rx": "학생회관", "t": "학생회관 앞은 동아리 모집철에 테이블이 줄지어 서요.", "en": "Club recruitment season fills the front of the Student Center with tables."},
-  {"rx": "스포츠센터|체육관", "t": "운동하고 나오면 승달산 바람이 땀을 금방 식혀 줘요.", "en": "After a workout, the breeze off Seungdalsan cools you down fast."}
+  {"rx": "스포츠센터|체육관", "t": "운동하고 나오면 승달산 바람이 땀을 금방 식혀 줘요.", "en": "After a workout, the breeze off Seungdalsan cools you down fast."},
+  {"rx": "인문대학", "t": "인문대 강의실 창밖으로 산자락이 보여요. 시 수업엔 그만한 배경이 없어요.", "en": "From the humanities classrooms you can see the hillside. No better backdrop for a poetry class."},
+  {"rx": "사범대학", "t": "사범대 앞을 지나면 모의 수업 연습하는 목소리가 들려요. 다들 벌써 선생님 같아요.", "en": "Passing the College of Education, you hear people practicing mock lessons. They already sound like teachers."},
+  {"rx": "약학대학", "t": "약대가 생긴 지 십 년이 넘었대요. 실습 가운 입고 지나가는 모습이 이제 익숙해요.", "en": "The pharmacy college is over ten years old now. Seeing lab coats walk by feels normal these days."},
+  {"rx": "공과대학", "t": "공대 호관 번호에 B20 같은 건물 코드까지 붙어 있어서 처음엔 암호 같았어요.", "en": "The engineering halls come with codes like B20 on top of their numbers. At first it looked like a cipher."},
+  {"rx": "자연과학대학", "t": "자연대 실험이 늦게 끝나면 캠퍼스가 깜깜해요. 별은 시내보다 훨씬 잘 보여요.", "en": "When a science lab runs late, campus is pitch dark. You see far more stars than in the city."},
+  {"rx": "생활과학대학", "t": "생활과학대 쪽은 실습 끝나는 날 고소한 냄새가 나요. 괜히 배가 고파져요.", "en": "The human ecology building smells delicious on practice days. Suddenly I'm hungry."},
+  {"rx": "강의동", "t": "강의동 사이 계단 오르내리다 보면 운동은 따로 안 해도 될 것 같아요.", "en": "After all the stairs between the lecture halls, I feel like I can skip the gym."},
+  {"rx": "분수대", "t": "축제 땐 분수대 둘레에 부스가 쭉 서요. 동네 꼬마들이 제일 신나 해요.", "en": "During the festival, booths line up around the fountain. The neighborhood kids are the most excited."},
+  {"rx": "대운동장", "t": "대운동장에서 해 질 녘에 달리면 승달산 쪽 하늘이 붉게 물들어요.", "en": "Run on the main field at sunset and the sky over Seungdalsan turns red."},
+  {"rx": "친환경농업연구센터", "t": "친환경농업연구센터 근처는 흙냄새가 나요. 캠퍼스가 농촌 한가운데라는 걸 실감해요.", "en": "It smells of soil near the eco-farming research center. You remember campus sits in the middle of farmland."},
+  {"rx": "정보종합센터", "t": "정보종합센터 컴퓨터실은 과제 출력하려는 사람들로 마감 날 아침마다 붐벼요.", "en": "The computer rooms at the information center are packed every deadline morning with people printing assignments."}
  ],
  "seasons": [
   {"id": "start", "months": [3], "icon": "🌱", "t": "새 학기 시작", "en": "New semester begins", "hint": "학생회관 들러 새 학기 공지 보기", "hintEn": "Check the new semester notices at the Student Union", "rx": "학생회관", "xp": 50, "say": "3월엔 서쪽 입구 너머 도림리 대학가도 다시 북적여요.", "sayEn": "In March the college strip in Dorim-ri, past the west entrance, gets busy again."},
