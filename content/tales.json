@@ -360,5 +360,137 @@
     "d": "A gimbap roll from Dorim-ri. Ten minutes between classes is plenty."
    }
   }
+ ],
+ "folks": [
+  {
+   "id": "islandteacher",
+   "icon": "🏝️",
+   "n": "섬마을 교단 동문",
+   "role": "목포사범학교를 나와 섬 학교에서 가르친 동문",
+   "at": {
+    "near": "^사범대학$"
+   },
+   "trail": "islandteacher",
+   "find": "chalk",
+   "lines": [
+    "이 학교가 1946년 목포사범학교로 시작했어요. 섬마을에 갈 선생님을 길러 냈지요.",
+    "처음엔 제주도 초등 선생님도 여기서 나갔어요. 배 타고 부임하는 게 흔한 일이었어요.",
+    "1963년 문 닫을 때까지 2,426명이 교단에 섰어요. 그 숫자 하나하나가 교실 하나예요.",
+    "분필 한 토막 떨어뜨렸는데, 혹시 보면 챙겨 가요. 칠판 앞에 설 날이 올지 모르잖아요."
+   ],
+   "en": {
+    "n": "Island classroom alumnus",
+    "role": "An alumnus of Mokpo Normal School who taught on island schools",
+    "lines": [
+     "This school began in 1946 as Mokpo Normal School, training teachers for island villages.",
+     "Early on, even elementary teachers for Jeju came from here. Taking a boat to your first post was normal.",
+     "By the time it closed in 1963, 2,426 people had gone on to teach. Each one of those is a classroom.",
+     "I dropped a piece of chalk. Take it if you see it. You may stand at a blackboard one day."
+    ]
+   }
+  },
+  {
+   "id": "fountainfest",
+   "icon": "⛲",
+   "n": "분수대 축제 기획단",
+   "role": "분수대 둘레에 부스 자리를 그리는 학생",
+   "at": {
+    "area": "^분수대$",
+    "spot": "pond"
+   },
+   "trail": "youfest",
+   "find": "ribbon",
+   "lines": [
+    "약속 장소는 무조건 분수대야. 여기서 만나자고 하면 아무도 안 헤매.",
+    "2025년 6월엔 YOU FESTIVAL이 이 둘레에서 열렸어. 부스, 푸드트럭, 교수합창단 무대까지 다 섰지.",
+    "초록이랑 파랑 꼰 리본 하나 떨어졌던데, 학교 색이야. 산하고 바다.",
+    "저녁엔 도림리 대학가까지 걸어가 봐. 축제 날엔 거기까지 캠퍼스야."
+   ],
+   "en": {
+    "n": "Fountain festival planner",
+    "role": "A student sketching booth spots around the fountain",
+    "lines": [
+     "The meeting spot is always the fountain. Say 'meet at the fountain' and nobody gets lost.",
+     "In June 2025, YOU FESTIVAL took over this circle: booths, food trucks, even a faculty choir stage.",
+     "Someone dropped a green and blue ribbon. School colors, for the mountains and the sea.",
+     "In the evening, walk to the Dorim-ri college street. On festival days, that's campus too."
+    ]
+   }
+  },
+  {
+   "id": "gimbaprunner",
+   "icon": "🍙",
+   "n": "강의 사이 김밥 원정대",
+   "role": "십 분 쉬는 시간에 대학가를 다녀오는 2학년",
+   "at": {
+    "spot": "town"
+   },
+   "find": "gimbap",
+   "lines": [
+    "쉬는 시간 십 분이면 충분해요. 서쪽 입구 나가서 김밥 한 줄 사 오는 데요.",
+    "여기 가게들은 학교 시간표 따라 문을 열고 닫아요. 방학엔 동네가 조용해져요.",
+    "제 김밥 한 줄이 어디 떨어졌는데요, 주우면 맛있게 드세요. 강의는 늦지 말고요."
+   ],
+   "en": {
+    "n": "Between-class gimbap runner",
+    "role": "A sophomore who makes the college street run in a ten-minute break",
+    "lines": [
+     "Ten minutes is plenty. Out the west entrance and back with a roll of gimbap.",
+     "Shops here open and close on the school timetable. During break the street goes quiet.",
+     "I dropped a roll somewhere. If you find it, enjoy. Just don't be late for class."
+    ]
+   }
+  },
+  {
+   "id": "museumdragon",
+   "icon": "🐲",
+   "n": "MCCA 로비 해설 학생",
+   "role": "박물관 로비에서 용 그림을 소개하는 자원봉사 학생",
+   "at": {
+    "near": "^목포대학교박물관$"
+   },
+   "trail": "dragon",
+   "find": "pencil",
+   "lines": [
+    "고개 들어 보세요. 높이 15m쯤 되는 용이 연필로 그려져 있어요.",
+    "2026년 4월 개교 80주년에 새로 단장하면서 학내 공모로 MCCA라는 이름을 얻었어요.",
+    "안쪽엔 영산강 유역의 큰 독무덤이 시대 순서대로 서 있어요. 하나씩 보면 시간이 걸어가는 것 같아요.",
+    "그 용을 그리다 닳은 연필이 어디 있다는 소문도 있어요. 믿거나 말거나요."
+   ],
+   "en": {
+    "n": "MCCA lobby guide",
+    "role": "A volunteer student who introduces the dragon drawing in the museum lobby",
+    "lines": [
+     "Look up. That's a dragon about 15 meters tall, drawn in pencil.",
+     "When it was renewed for the 80th anniversary in April 2026, a campus contest gave it the name MCCA.",
+     "Inside, the great jar burials of the Yeongsan River basin stand in time order. It's like watching time walk past.",
+     "Rumor says the pencil worn down drawing that dragon is lying around somewhere. Believe it or not."
+    ]
+   }
+  },
+  {
+   "id": "seungdalhiker",
+   "icon": "⛰️",
+   "n": "승달산 새벽 등산 주민",
+   "role": "주말 새벽마다 승달산에 오르는 청계면 주민",
+   "at": {
+    "spot": "hill"
+   },
+   "find": "hoof",
+   "lines": [
+    "승달산은 한자로 쓰면 '스님이 깨친 산'이라는 뜻이에요.",
+    "산속 목우암엔 꿈에 본 소가 바위에 발자국을 남긴 자리에 암자를 지었다는 이야기가 있어요.",
+    "올라가다 보면 그 발자국 닮은 돌이 하나 있어요. 저는 볼 때마다 소한테 인사해요."
+   ],
+   "en": {
+    "n": "Seungdalsan dawn hiker",
+    "role": "A Cheonggye-myeon neighbor who climbs Seungdalsan at dawn on weekends",
+    "lines": [
+     "Written in Chinese characters, Seungdalsan means 'the mountain where a monk found enlightenment'.",
+     "Up at Mogu Hermitage, the story goes it was built where a cow from a dream left a hoofprint on the rock.",
+     "On the way up there's a stone that looks like that hoofprint. I say hello to the cow every time."
+    ]
+   }
+  }
  ]
 }
