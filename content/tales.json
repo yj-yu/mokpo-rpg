@@ -1,0 +1,364 @@
+{
+ "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+ "trails": [
+  {
+   "id": "islandteacher",
+   "icon": "🏝️",
+   "n": "섬마을 선생님의 학교",
+   "intro": "이 학교는 1946년 목포사범학교로 시작했다. 섬과 바닷가 마을 학교에 갈 선생님을 길러 내던 곳이다. 2026년 80번째 생일을 맞은 학교의 발자취를 따라 걸어 보자.",
+   "xp": 80,
+   "steps": [
+    {
+     "at": {
+      "spot": "gate"
+     },
+     "n": "캠퍼스 서쪽 입구",
+     "t": "이름은 목포대인데 이 캠퍼스는 무안군 청계면에 있다. 그래서 청계캠퍼스라고도 부른다. 친구에게 설명하다 보면 지도 앱부터 켜게 된다.",
+     "en": {
+      "n": "West Entrance",
+      "t": "It's called Mokpo National University, but this campus is in Cheonggye, Muan County, so people also call it Cheonggye Campus. Explaining it to friends usually ends with opening a map app."
+     }
+    },
+    {
+     "at": {
+      "near": "^사범대학$"
+     },
+     "n": "사범대학",
+     "t": "목포사범학교는 섬마을 선생님을 길렀고, 처음엔 제주도 초등 선생님도 이곳에서 나왔다. 1963년 문을 닫기까지 열세 번 졸업식에서 2,426명이 교단으로 떠났다.",
+     "en": {
+      "n": "College of Education",
+      "t": "Mokpo Normal School trained teachers for island villages, and at first even Jeju's elementary teachers came from here. Before closing in 1963, it held thirteen graduations and sent 2,426 people to the classroom."
+     }
+    },
+    {
+     "at": {
+      "near": "^도서관$"
+     },
+     "n": "도서관",
+     "t": "목포 시내에서 도림으로 옮기는 계획은 1981년에 정해졌고, 1982년부터 해마다 조금씩 이사했다. 한 번에 다 옮기지 않은 덕에 이사 이야기가 해마다 하나씩 생겼다.",
+     "en": {
+      "n": "Library",
+      "t": "The plan to move from downtown Mokpo to Dorim was set in 1981, and from 1982 the school moved a little each year. Moving bit by bit meant a new moving story every year."
+     }
+    },
+    {
+     "at": {
+      "near": "^70주년기념관$"
+     },
+     "n": "70주년기념관",
+     "t": "70주년 때 이름을 붙인 건물인데 벌써 80주년이 지났다. 다음 기념관 이름을 미리 지어 두자는 농담이 나온다.",
+     "en": {
+      "n": "70th Anniversary Hall",
+      "t": "Named for the 70th anniversary, and the 80th has already come and gone. People joke it's time to name the next one."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "목포사범학교가 주로 길러 낸 사람은?",
+    "o": [
+     "섬과 바닷가 학교 선생님",
+     "배를 모는 선장",
+     "등대지기"
+    ],
+    "a": 0,
+    "en": {
+     "q": "Who did Mokpo Normal School mostly train?",
+     "o": [
+      "Teachers for island and coastal schools",
+      "Ship captains",
+      "Lighthouse keepers"
+     ]
+    }
+   },
+   "en": {
+    "n": "The School of Island Teachers",
+    "intro": "This school began in 1946 as Mokpo Normal School, training teachers bound for island and seaside village schools. Follow the footsteps of a school that turned 80 in 2026."
+   }
+  },
+  {
+   "id": "youfest",
+   "icon": "⛲",
+   "n": "분수대에서 대학가까지",
+   "intro": "약속 장소는 분수대, 저녁은 도림리 대학가. 이 캠퍼스 사람들의 하루는 대개 이 길 위에 있다. 축제 날이면 동네 분들까지 함께 걷는 길이다.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "area": "^분수대$",
+      "spot": "pond"
+     },
+     "n": "분수대",
+     "t": "캠퍼스 한복판 약속 장소. 2025년 6월 'YOU FESTIVAL'이 이 분수대 둘레에서 열려 부스와 푸드트럭, 교수합창단 무대까지 섰다.",
+     "en": {
+      "n": "Fountain",
+      "t": "The meeting spot in the middle of campus. In June 2025, YOU FESTIVAL took over the area around this fountain with booths, food trucks and even a professors' choir on stage."
+     }
+    },
+    {
+     "at": {
+      "near": "^학생회관$"
+     },
+     "n": "학생회관",
+     "t": "동아리 모집철엔 앞마당에 테이블이 줄지어 선다. 한 바퀴 돌고 나면 가입 신청서가 손에 서너 장 들려 있다.",
+     "en": {
+      "n": "Student Union",
+      "t": "During club recruiting season, tables line the front yard. One lap and you're holding three or four sign up forms."
+     }
+    },
+    {
+     "at": {
+      "area": "^목포대학교 대운동장$",
+      "spot": "field"
+     },
+     "n": "대운동장",
+     "t": "체육대회 날이면 학과 깃발이 줄을 선다. 승달산에서 내려오는 바람이 땀을 금방 식혀 준다.",
+     "en": {
+      "n": "Main Field",
+      "t": "On sports day, department flags line up. The wind coming down from Seungdalsan cools you off fast."
+     }
+    },
+    {
+     "at": {
+      "spot": "town"
+     },
+     "n": "도림리 대학가",
+     "t": "서쪽 입구 너머 상점 거리. 김밥집, 치킨집, 카페가 학교 시간표에 맞춰 문을 열고 닫는다. 축제 날엔 동네 전체가 캠퍼스가 된다.",
+     "en": {
+      "n": "Dorim-ri College Street",
+      "t": "The shop street past the west entrance. Gimbap places, chicken joints and cafes open and close on the school timetable. On festival days the whole village becomes campus."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "2025년 6월 학생 축제가 열린 곳은?",
+    "o": [
+     "분수대 일원",
+     "목포 시내 항구",
+     "승달산 꼭대기"
+    ],
+    "a": 0,
+    "en": {
+     "q": "Where was the June 2025 student festival held?",
+     "o": [
+      "Around the fountain",
+      "Mokpo harbor downtown",
+      "Top of Seungdalsan"
+     ]
+    }
+   },
+   "en": {
+    "n": "From the Fountain to College Street",
+    "intro": "Meet at the fountain, eat dinner in Dorim-ri. Most days here happen along this path, and on festival days the neighbors walk it too."
+   }
+  },
+  {
+   "id": "dragon",
+   "icon": "🐉",
+   "n": "용 그림에서 승달산까지",
+   "intro": "박물관 로비엔 15m 높이의 용이 솟아오르고, 캠퍼스 동쪽엔 승달산이 이어진다. 옛것과 전설이 사는 쪽으로 걸어 보자.",
+   "xp": 75,
+   "steps": [
+    {
+     "at": {
+      "near": "^목포대학교박물관$"
+     },
+     "n": "박물관 MCCA",
+     "t": "2026년 4월 개교 80주년에 새로 단장하며 학내 공모로 MCCA라는 이름을 얻었다. 로비엔 솟아오르는 용을 그린 높이 약 15m의 연필 그림이 걸려 있다. 올려다보다 목이 아프다. 안쪽엔 영산강 유역의 큰 독무덤이 시대 순서대로 늘어서 있다.",
+     "en": {
+      "n": "Museum MCCA",
+      "t": "Renovated for the 80th anniversary in April 2026, it got the name MCCA through a campus contest. In the lobby hangs a pencil drawing of a rising dragon, about 15 meters tall. Your neck hurts from looking up. Inside, big jar coffins from the Yeongsan River basin stand in order of age."
+     }
+    },
+    {
+     "at": {
+      "near": "^친환경농업연구센터$"
+     },
+     "n": "친환경농업연구센터",
+     "t": "승달산 쪽으로 가는 길목. 여름엔 논밭이 제일 바쁜 연구실이라, 방학은 사람만 쉰다.",
+     "en": {
+      "n": "Eco-friendly Agriculture Research Center",
+      "t": "On the way toward Seungdalsan. In summer the fields are the busiest lab. Only the people get a vacation."
+     }
+    },
+    {
+     "at": {
+      "spot": "hill"
+     },
+     "n": "승달산 자락",
+     "t": "승달산은 한자로 僧達山, 글자대로 읽으면 '스님이 깨친 산'이다. 산속 암자 목우암에는 꿈에 본 소가 바위에 발자국을 남긴 자리에 암자를 지었다는 이야기가 전한다.",
+     "en": {
+      "n": "Foot of Seungdalsan",
+      "t": "Seungdalsan is written 僧達山, literally 'the mountain where a monk attained understanding'. Its hermitage, Mogu-am, comes with a story: it was built where a cow seen in a dream left hoofprints on a rock."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "박물관 로비의 15m 연필 그림 속 주인공은?",
+    "o": [
+     "고래",
+     "용",
+     "학"
+    ],
+    "a": 1,
+    "en": {
+     "q": "What does the 15 m pencil drawing in the museum lobby show?",
+     "o": [
+      "A whale",
+      "A dragon",
+      "A crane"
+     ]
+    }
+   },
+   "en": {
+    "n": "From the Dragon Drawing to Seungdalsan",
+    "intro": "A 15 meter dragon rises in the museum lobby, and Seungdalsan stretches east of campus. Walk toward where old things and legends live."
+   }
+  }
+ ],
+ "finds": [
+  {
+   "id": "ribbon",
+   "icon": "🎀",
+   "n": "초록 파랑 리본",
+   "d": "학교 색 초록과 파랑을 꼰 리본. 산과 바다를 같이 챙긴 색이다.",
+   "at": {
+    "area": "^분수대$",
+    "spot": "pond"
+   },
+   "en": {
+    "n": "Green and blue ribbon",
+    "d": "A ribbon twisting the school colors, green and blue, mountains and sea together."
+   }
+  },
+  {
+   "id": "chalk",
+   "icon": "🖍️",
+   "n": "사범학교 분필",
+   "d": "섬마을 교실로 떠난 선생님들이 쓰던 분필 한 토막.",
+   "at": {
+    "near": "^사범대학$"
+   },
+   "en": {
+    "n": "Normal school chalk",
+    "d": "A stub of chalk like the ones teachers carried to island classrooms."
+   }
+  },
+  {
+   "id": "islandmap",
+   "icon": "🗺️",
+   "n": "올해의 섬 지도",
+   "d": "해마다 섬 하나를 골라 함께 조사하는 도서문화연구원의 지도 한 장.",
+   "at": {
+    "near": "^도서관$"
+   },
+   "en": {
+    "n": "Island of the year map",
+    "d": "A map from the island culture institute, which picks one island to study together every year."
+   }
+  },
+  {
+   "id": "jar",
+   "icon": "🏺",
+   "n": "작은 옹관 모형",
+   "d": "영산강 독무덤을 손바닥만 하게 줄인 모형.",
+   "at": {
+    "near": "^목포대학교박물관$"
+   },
+   "en": {
+    "n": "Tiny jar coffin model",
+    "d": "A palm sized model of a Yeongsan River jar coffin."
+   }
+  },
+  {
+   "id": "shell",
+   "icon": "🐚",
+   "n": "조개더미 조개껍데기",
+   "d": "박물관이 발굴한 해남 군곡리 조개더미에서 온 듯한 조개껍데기. 그 유적은 2003년 국가 사적이 되었다.",
+   "at": {
+    "spot": "park"
+   },
+   "en": {
+    "n": "Shell mound shell",
+    "d": "A shell like those from the Gungok-ri shell mound in Haenam the museum excavated, a national historic site since 2003."
+   }
+  },
+  {
+   "id": "pencil",
+   "icon": "✏️",
+   "n": "용 그린 연필",
+   "d": "로비의 15m 용을 그리다 닳은 연필이라는 소문이 있다.",
+   "at": {
+    "near": "^목포대학교박물관$"
+   },
+   "en": {
+    "n": "Dragon pencil",
+    "d": "Rumored to be worn down drawing the 15 meter lobby dragon."
+   }
+  },
+  {
+   "id": "hoof",
+   "icon": "🐄",
+   "n": "소 발자국 돌",
+   "d": "승달산 목우암 이야기 속 소 발자국을 닮은 돌.",
+   "at": {
+    "spot": "hill"
+   },
+   "en": {
+    "n": "Hoofprint stone",
+    "d": "A stone with marks like the cow's hoofprints in the Mogu-am story."
+   }
+  },
+  {
+   "id": "band",
+   "icon": "🎟️",
+   "n": "YOU FESTIVAL 팔찌",
+   "d": "분수대 축제 입장 팔찌. 동네 분들도 같이 찼다.",
+   "at": {
+    "near": "^학생회관$"
+   },
+   "en": {
+    "n": "YOU FESTIVAL band",
+    "d": "A wristband from the fountain festival. Neighbors wore them too."
+   }
+  },
+  {
+   "id": "badge80",
+   "icon": "🎂",
+   "n": "80주년 배지",
+   "d": "1946년에서 2026년까지, 80번째 생일 배지.",
+   "at": {
+    "near": "^70주년기념관$"
+   },
+   "en": {
+    "n": "80th anniversary badge",
+    "d": "1946 to 2026: an 80th birthday badge."
+   }
+  },
+  {
+   "id": "roomno",
+   "icon": "🔢",
+   "n": "강의동 번호표",
+   "d": "강의동은 1부터 5까지. 번호 헷갈리면 지각 확정이다.",
+   "at": {
+    "near": "^강의동 1$"
+   },
+   "en": {
+    "n": "Lecture hall number",
+    "d": "Lecture halls go 1 through 5. Mix them up and you're late, guaranteed."
+   }
+  },
+  {
+   "id": "gimbap",
+   "icon": "🍙",
+   "n": "대학가 김밥 한 줄",
+   "d": "도림리 대학가에서 산 김밥. 강의 사이 십 분이면 충분하다.",
+   "at": {
+    "spot": "town"
+   },
+   "en": {
+    "n": "College street gimbap",
+    "d": "A gimbap roll from Dorim-ri. Ten minutes between classes is plenty."
+   }
+  }
+ ]
+}

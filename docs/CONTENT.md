@@ -22,3 +22,12 @@ OSM에 이름이 없는 캠퍼스 안 건물 35채는 `tools/name_generic.py`가
 | 목포캠퍼스의 도서문화연구원, 신해양산업단지캠퍼스(영암 대불산단, 조선 해양 학과), 단과대학 9곳, 의학 외 거의 모든 분야 | 한국어 위키백과 「국립목포대학교」 https://ko.wikipedia.org/wiki/국립목포대학교 |
 | 도서문화연구원 1983년 설립, 해마다 섬 하나 공동 조사, 학술지 『도서문화』 | 대학저널 「목포대 학술지, 한국연구재단 학술등재지 선정」 https://dhnews.co.kr/news/view/179510767611937 |
 | 학생 축제(2025년 6월 4~5일, 2024년 대동제 10월 29~30일), 게임 속 이달의 행사 | https://www.joongangenews.com/news/articleView.html?idxno=424341 |
+
+## 이야기 길(tales.json)
+이야기 길과 명물 찾기(campus-tales.js)는 위 facts.json 출처(1946 목포사범학교, 섬과 제주 교사 양성, 1963년까지 2,426명, 1981 이전 계획과 1982 이전, 청계캠퍼스, 학교 색, 박물관 MCCA와 15m 용 그림, 옹관 전시, 군곡리 조개더미, 도서문화연구원, 80주년)를 다시 엮고 아래 자료를 더했다. 문장은 새로 썼다.
+
+| 내용 | 출처 |
+| --- | --- |
+| 2025 YOU FESTIVAL 6월 4~5일 도림캠퍼스 분수대 일원, 체험 부스, 푸드트럭, 교수합창단 공연, 지역 주민 함께 | 중앙이뉴스 https://www.joongangenews.com/news/articleView.html?idxno=424341 |
+| 승달산 한자 표기 僧達山 | 한국민족문화대백과 「총지사」 https://encykorea.aks.ac.kr/Article/E0057152 |
+| 승달산 목우암, 꿈에 본 소와 바위 발자국 설화 | 한국민족문화대백과 「승달산 목우암」 https://encykorea.aks.ac.kr/Article/E0018660 |
