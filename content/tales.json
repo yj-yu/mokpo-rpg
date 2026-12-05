@@ -213,6 +213,80 @@
     "n": "From the Dragon Drawing to Seungdalsan",
     "intro": "A 15 meter dragon rises in the museum lobby, and Seungdalsan stretches east of campus. Walk toward where old things and legends live."
    }
+  },
+  {
+   "id": "seven",
+   "icon": "🧭",
+   "n": "일곱 고을 국립대",
+   "xp": 60,
+   "intro": "무안 청계의 이 캠퍼스는 요즘 목포, 영암, 나주, 담양, 장흥, 강진까지 일곱 고을에 캠퍼스를 둔 학교의 본거지가 되었다. 몇 해 사이 크게 바뀐 이야기를 따라가 보자.",
+   "steps": [
+    {
+     "at": {
+      "spot": "gate"
+     },
+     "n": "정문",
+     "t": "2024년 교육부 글로컬대학30에 호남권 국립대로는 혼자 본지정되었다. 5년 동안 나라와 도, 시군에서 2,854억 원을 받아 학교를 고친다.",
+     "en": {
+      "n": "Main Gate",
+      "t": "In 2024 it was the only national university in the Honam region fully selected for the Ministry of Education's Glocal University 30 program. Over five years, 285.4 billion won from the state, province and counties goes into reshaping the school."
+     }
+    },
+    {
+     "at": {
+      "near": "^70주년기념관$"
+     },
+     "n": "70주년기념관",
+     "t": "2025년 연차평가에서 전국 26개 글로컬대학 가운데 혼자 S등급을 받았다. 숙제 검사에서 맨 위 칸을 받은 셈이다.",
+     "en": {
+      "n": "70th Anniversary Hall",
+      "t": "In the 2025 annual review it was the only one of the 26 Glocal universities to earn an S grade. Think of it as the one top mark on the homework check."
+     }
+    },
+    {
+     "at": {
+      "near": "^도서관$"
+     },
+     "n": "도서관",
+     "t": "2026년 3월 전남도립대와 하나가 되며 2년제 전문학사, 4년제 학사, 대학원을 한 학교 안에서 잇는 다층학사제를 국내에서 처음 들였다.",
+     "en": {
+      "n": "Library",
+      "t": "When it merged with Jeonnam State University in March 2026, it became the first in Korea to link two-year associate degrees, four-year degrees and graduate study inside one school."
+     }
+    },
+    {
+     "at": {
+      "near": "^약학대학$"
+     },
+     "n": "약학대학",
+     "t": "2010년 약대 설치가 확정된 뒤 다음 꿈은 의대였다. 1990년부터 36년을 요청한 끝에 2026년 2월 정원 100명이 정해졌고 2030년 문을 여는 것이 목표다.",
+     "en": {
+      "n": "College of Pharmacy",
+      "t": "After the pharmacy college was approved in 2010, the next dream was a medical school. After 36 years of requests starting in 1990, a quota of 100 students was set in February 2026, with an opening planned for 2030."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "전남도립대와 통합한 뒤 이 학교 캠퍼스는 몇 개 시군에 있을까?",
+    "o": [
+     "일곱",
+     "셋",
+     "다섯"
+    ],
+    "a": 0,
+    "en": {
+     "q": "After the merger with Jeonnam State University, in how many cities and counties does the school have campuses?",
+     "o": [
+      "Seven",
+      "Three",
+      "Five"
+     ]
+    }
+   },
+   "en": {
+    "n": "A National University of Seven Towns",
+    "intro": "This campus in Cheonggye, Muan, is now home base for a school with campuses in seven towns, from Mokpo and Yeongam to Naju, Damyang, Jangheung and Gangjin. Follow how much it changed in just a few years."
+   }
   }
  ],
  "finds": [
@@ -540,18 +614,18 @@
   }
  ],
  "clubs": [
- null,
- null,
- null,
- null,
- {
-  "n": "과학기술 동아리 M.R.C",
-  "d": "이공계 과학기술동아리 지원사업에 뽑혔고 대학벤처동아리 경진대회에서 최우수상을 받았다. 천막 안에 납땜 냄새가 난다.",
-  "en": {
-   "n": "M.R.C science and tech club",
-   "d": "Picked for a national student science club grant and winner of the top prize at a university venture club contest. The tent smells of solder."
-  }
- },
- null
-]
+  null,
+  null,
+  null,
+  null,
+  {
+   "n": "과학기술 동아리 M.R.C",
+   "d": "이공계 과학기술동아리 지원사업에 뽑혔고 대학벤처동아리 경진대회에서 최우수상을 받았다. 천막 안에 납땜 냄새가 난다.",
+   "en": {
+    "n": "M.R.C science and tech club",
+    "d": "Picked for a national student science club grant and winner of the top prize at a university venture club contest. The tent smells of solder."
+   }
+  },
+  null
+ ]
 }
