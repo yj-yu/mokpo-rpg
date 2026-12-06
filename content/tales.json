@@ -287,6 +287,69 @@
     "n": "A National University of Seven Towns",
     "intro": "This campus in Cheonggye, Muan, is now home base for a school with campuses in seven towns, from Mokpo and Yeongam to Naju, Damyang, Jangheung and Gangjin. Follow how much it changed in just a few years."
    }
+  },
+  {
+   "id": "onion",
+   "icon": "🧅",
+   "n": "황토밭 양파 이야기",
+   "xp": 60,
+   "intro": "캠퍼스를 나서면 붉은 황토밭이 펼쳐진다. 학교가 있는 청계면이 이 나라 양파의 첫 고향이라는 이야기를 따라 걸어 보자.",
+   "steps": [
+    {
+     "at": {
+      "near": "^친환경농업연구센터$"
+     },
+     "n": "친환경농업연구센터",
+     "t": "학교 둘레 무안반도는 붉은 황토밭이다. 황토에 미네랄이 많고, 바다 곁이라 겨울이 따뜻하고 알이 굵어지는 철에는 서늘해 양파가 잘 자란다. 거두는 때는 4월에서 6월이다.",
+     "en": {
+      "n": "Eco-Friendly Agriculture Research Center",
+      "t": "The Muan Peninsula around campus is red clay farmland. The soil is rich in minerals, and being by the sea keeps winters mild and the bulb-growing season cool, so onions thrive. They are harvested from April to June."
+     }
+    },
+    {
+     "at": {
+      "poi": "^청계정류소$"
+     },
+     "n": "청계정류소",
+     "t": "무안 양파는 바로 이 청계면의 사마리에서 처음 길렀다고 전한다. 1930~40년대 일본에서 씨와 기르는 법을 들여왔고, 그 뒤 함평, 나주, 영광으로 퍼졌다.",
+     "en": {
+      "n": "Cheonggye Bus Stop",
+      "t": "Muan onions are said to have first been grown in Sama-ri, right here in Cheonggye-myeon. Seeds and growing methods came from Japan in the 1930s or 40s, and the crop later spread to Hampyeong, Naju and Yeonggwang."
+     }
+    },
+    {
+     "at": {
+      "near": "^생활과학대학$"
+     },
+     "n": "생활과학대학",
+     "t": "무안은 나라 양파의 20%쯤을 거두는 가장 큰 산지다. 짚불에 구운 돼지고기에 양파김치를 곁들이는 것이 무안 별미인데, 양파김치가 기름진 맛을 잡아 준다.",
+     "en": {
+      "n": "College of Human Ecology",
+      "t": "Muan grows about 20 percent of the country's onions, more than anywhere else. A local favorite is pork grilled over burning straw, served with onion kimchi to cut the richness."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "무안 양파를 처음 기른 곳으로 전하는 면은?",
+    "o": [
+     "청계면",
+     "해제면",
+     "일로읍"
+    ],
+    "a": 0,
+    "en": {
+     "q": "Which township is said to be where Muan onions were first grown?",
+     "o": [
+      "Cheonggye-myeon",
+      "Haeje-myeon",
+      "Illo-eup"
+     ]
+    }
+   },
+   "en": {
+    "n": "Onions of the Red Clay Fields",
+    "intro": "Step off campus and red clay fields stretch out around you. Follow the story that Cheonggye, the township around the university, is where Korean onions first took root."
+   }
   }
  ],
  "finds": [
