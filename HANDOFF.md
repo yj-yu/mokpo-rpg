@@ -43,3 +43,6 @@
 
 ## 캠퍼스 랜드마크
 - `campus-landmarks.js` + `SCHOOL.landmarks`: 정문, 시계탑, 석탑, 조형물 등 대표 랜드마크를 실제 OSM 자리에. 자세한 것은 `docs/LANDMARKS.md`.
+
+## 2026-12-09 공용 캐릭터 승차 회귀 (RIG-004)
+- 경북대 자체 QA 성공판의 avatar 및 회귀 테스트 3개 파일만 이식. 목포대 실제 남녀 GLB 및 Three mixer 격리 검사: 이전 repeat 0 UpperLegL quaternion drift 0.5366223274177674 실패, 수정 7200 단언과 JS 문법 3개 통과. 기존 학교별 QA 및 starter-entry 유지, 신규 테스트 경로만 트리거 추가. 공개 화면/실기기 FPS/실서버 다중 접속 미검증; 새 Actions 결과 확인 필요.
