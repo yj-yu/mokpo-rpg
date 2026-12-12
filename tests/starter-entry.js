@@ -26,6 +26,8 @@ function approachFreshGate(){
  throw Error("No safe approach to fresh gate objective");
 }
 module.exports=async({browser,base,out})=>{
+ const story=require("../content/roles.json").roles.find(r=>r.id==="fresh")?.steps[0];
+ assert(story?.spot==="gate"&&story.t&&story.say,"Fresh gate story data missing");
  const failures=[];
  for(const mobile of [false,true]){
   const page=await browser.newPage(mobile?{viewport:{width:390,height:844},hasTouch:true,isMobile:true}:{viewport:{width:1100,height:720}});
@@ -42,11 +44,12 @@ module.exports=async({browser,base,out})=>{
    const gateApproach=await page.evaluate(approachFreshGate);
    console.log("fresh gate approach",mobile?"mobile":"desktop",JSON.stringify(gateApproach));
    stage="onboarding story acknowledgement";
-   await page.waitForFunction(()=>{
-    const K=window.__g,card=document.getElementById("card");
+   await page.waitForFunction((story)=>{
+    const K=window.__g,card=document.getElementById("card"),expected=window.I18N.data(story);
     return K?.entered&&K.role.state.role==="fresh"&&K.role.state.step===1&&
-     !card.hidden&&/^(정문에서 출발하기|Start at the Main Gate)$/.test(card.querySelector("h2")?.textContent||"");
-   },null,{timeout:60000});
+     !card.hidden&&card.querySelector("h2")?.textContent===expected.t&&
+     card.querySelector(".fact")?.textContent===expected.say;
+   },story,{timeout:60000});
    const continueButton=page.locator("#card #c-close");
    if(mobile)await continueButton.tap({timeout:10000});else await continueButton.click({timeout:10000});
    await page.waitForFunction(()=>window.__g.role.state.step===1&&document.getElementById("card").hidden&&!document.querySelector("dialog[open]"),null,{timeout:30000});
