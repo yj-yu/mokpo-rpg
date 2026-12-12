@@ -181,6 +181,67 @@ async function checkPooledShadows(source){
  return checks;
 }
 
+function checkActivePlayPriority(source,playerSource){
+ const getStart=playerSource.indexOf('Object.defineProperty(P, "hasControlInput"'),getEnd=playerSource.indexOf('    addEventListener("blur", clearInput);',getStart);
+ const introStart=source.indexOf("function firstRunTick(dt){"),introEnd=source.indexOf("  // Like KAIST",introStart);
+ const clipStart=source.indexOf("const playerClip="),clipEnd=source.indexOf("  /* 멀티:",clipStart);
+ assert(getStart>=0&&getEnd>getStart&&introStart>=0&&introEnd>introStart&&clipStart>=0&&clipEnd>clipStart,"active-play guards must exist");
+ const makeInput=new Function("P","keys","state","let {sid,drag,tp}=state;"+playerSource.slice(getStart,getEnd)+";return P.hasControlInput;");
+ assert.equal(makeInput({}, {}, {sid:null,drag:null,tp:new Map()}),false);
+ for(const code of ["KeyW","KeyA","KeyS","KeyD","ArrowUp","ArrowLeft","ArrowDown","ArrowRight"])assert.equal(makeInput({}, {[code]:true},{sid:null,drag:null,tp:new Map()}),true);
+ for(const state of [{sid:0,drag:null,tp:new Map()},{sid:null,drag:{},tp:new Map()},{sid:null,drag:null,tp:new Map([[1,{}]])}])assert.equal(makeInput({}, {},state),true);
+ const make=new Function("P","K","document",`
+ let status="ready",camBefore=null,waited=0,wavePending=1.6,opened=0;
+ const open=()=>opened++;
+ `+source.slice(introStart,introEnd)+source.slice(clipStart,clipEnd)+`
+ return {tick:firstRunTick,clip:playerFrameClip,opened:()=>opened,wave:()=>wavePending};
+ `);
+ const cases=[
+  [{hasControlInput:true},{}],[{speed:2},{}],[{jumping:true},{}],
+  [{},{vehicles:{active:{}}}],[{},{vehicles:{transition:{}}}],[{},{boat:{active:true}}],
+  [{},{waterbirds:{possessed:true}}],[{},{gooseCinema:{active:true}}],
+  [{},{combat:{down:true}}],[{},{combat:{recovering:true}}],[{},{combat:{reacting:true}}]
+ ];
+ const doc={getElementById(id){return id==="loading"?null:{hidden:id==="card"};},querySelector(){return null;}};
+ for(const [pv,kv] of cases){
+  const P={speed:0},K={},h=make(P,K,doc);
+  h.tick(.7);Object.assign(P,pv);Object.assign(K,kv);
+  for(let i=0;i<12;i++)h.tick(.1);
+  assert.equal(h.opened(),0,"active mode must not open wardrobe");
+  Object.assign(P,{speed:0,hasControlInput:false,jumping:false});for(const k of Object.keys(K))delete K[k];
+  h.tick(.7);assert.equal(h.opened(),0,"idle delay must restart after activity");h.tick(.2);assert.equal(h.opened(),1);
+ }
+ for(const [pv,kv,name] of [
+  [{speed:3},{},"walk"],[{speed:8,run:true},{},"run"],[{jumping:true},{},"run"],
+  [{hasControlInput:true},{},"idle"],[{},{vehicles:{active:{}}},"idle"],
+  [{},{vehicles:{transition:{}}},"interact"],[{},{boat:{active:true}},"idle"],
+  [{},{waterbirds:{possessed:true}},"idle"],[{},{gooseCinema:{active:true}},"idle"],
+  [{},{combat:{down:true}},"death"],[{},{combat:{recovering:true}},"idle"],[{},{combat:{reacting:true}},"interact"]
+ ]){const h=make({speed:0,...pv},kv,doc);assert.equal(h.clip(.1,true),name);assert.equal(h.wave(),0);}
+ const idle=make({speed:0},{},doc);assert.equal(idle.clip(.1,true),"wave");assert.equal(idle.clip(.1,false),"idle");assert.equal(idle.wave(),0);
+}
+
+function checkDeferredWardrobeClose(source){
+ const a=source.indexOf("  function finishWardrobe(){"),b=source.indexOf('  dialog.addEventListener("close",finishWardrobe);',a);
+ assert(a>=0&&b>a,"wardrobe close handler missing");
+ const run=new Function("assert",`return function(mode,open){
+  let held=true,clears=0,closed=0,applied=null,styles=0;
+  const old={head:"old"},P={cam:{yaw:9,dist:9},clearInput(){held=false;clears++;}};
+  let camBefore={yaw:1,dist:5},before=old,styleBefore={hat:"old"};
+  const dialog={open,returnValue:mode},SSL=["hat"],stageClose=()=>closed++,apply=x=>applied=x,setStyle=()=>styles++;
+  `+source.slice(a,b)+`
+  const result=finishWardrobe();
+  assert.equal(held,true,"deferred wardrobe close erased newly delivered movement");
+  assert.equal(clears,0);
+  if(open){assert.equal(closed,0);assert.equal(P.cam.yaw,9);return;}
+  assert.equal(closed,1);assert.equal(P.cam.yaw,1);assert.equal(P.cam.dist,5);
+  assert.equal(applied,mode==="ok"?null:old);assert.equal(styles,mode==="ok"?0:1);
+  assert.equal(result,mode==="ok"?null:old);
+  assert.equal(finishWardrobe(),null);assert.equal(closed,1);assert.equal(held,true);
+ }`)(assert);
+ for(const mode of ["ok","cancel"])for(const open of [true,false])run(mode,open);
+}
+
 async function checkInitialAssetRecovery({browser,base,out}){
  for(const mobile of [false,true]){
   const name=mobile?"mobile":"desktop",page=await browser.newPage(mobile?{viewport:{width:390,height:844},hasTouch:true,isMobile:true}:{viewport:{width:1280,height:800}});
@@ -246,6 +307,8 @@ async function captureAvatarSample(page,path){
 }
 
 module.exports=async({browser,base,out})=>{
+ checkDeferredWardrobeClose(avatarSource);
+ checkActivePlayPriority(avatarSource,require("node:fs").readFileSync(require("node:path").join(__dirname,"../player.js"),"utf8"));
  await checkInitialAssetRecovery({browser,base,out});
  await require('./avatar-seat.cjs')(avatarSource);
  await checkPeerRigLifecycle(avatarSource,require("node:fs").readFileSync(require("node:path").join(__dirname,"../net.js"),"utf8"));
@@ -283,7 +346,7 @@ module.exports=async({browser,base,out})=>{
     const b=await page.locator("#stick").boundingBox();assert(b,"mobile joystick");
     const cdp=await page.context().newCDPSession(page);
     await cdp.send("Input.dispatchTouchEvent",{type:"touchStart",touchPoints:[{x:Math.round(b.x+b.width/2),y:Math.round(b.y+b.height*.17),id:1}]});
-    try{await page.waitForFunction(()=>["Walk","Run"].includes(__g.avatar.clip),null,{timeout:30000});await captureAvatarSample(page,out+"/avatar-"+name+"-move.png");}
+    try{await page.waitForFunction(()=>["Walk","Run"].includes(__g.avatar.clip),null,{timeout:30000});assert(await page.evaluate(()=>__g.player.hasControlInput),"touch joystick counts as control");await captureAvatarSample(page,out+"/avatar-"+name+"-move.png");}
     finally{await cdp.send("Input.dispatchTouchEvent",{type:"touchEnd",touchPoints:[]});await cdp.detach();}
    }else{
     await page.keyboard.down("w");try{await page.waitForFunction(()=>__g.avatar.clip==="Walk",null,{timeout:30000});await captureAvatarSample(page,out+"/avatar-walk.png");await page.keyboard.down("Shift");try{await page.waitForFunction(()=>__g.avatar.clip==="Run",null,{timeout:30000});await captureAvatarSample(page,out+"/avatar-run.png");}finally{await page.keyboard.up("Shift");}}finally{await page.keyboard.up("w");}

@@ -613,6 +613,15 @@
   }
   const playerClip=()=>K.combat?.down?"death":P.jumping?"run":K.vehicles?.transition?"interact":K.combat?.reacting?"interact":P.speed>.15&&!K.vehicles?.active?(P.run?"run":"walk"):"idle";
 
+  // A wardrobe confirmation wave is cosmetic; locomotion and active gameplay take priority.
+  function playerFrameClip(dt,visible){
+   const name=playerClip();
+   if(!visible||name!=="idle"||P.hasControlInput||K.vehicles?.active||K.boat?.active||
+    K.waterbirds?.possessed||K.gooseCinema?.active||K.combat?.recovering)wavePending=0;
+   if(wavePending<=0)return name;
+   wavePending=Math.max(0,wavePending-dt);return "wave";
+  }
+
   /* 멀티: 내 모양을 look 칸에 실어 보낸다 */
   let wrapped=null,lastSent="";
   function wrapNet(){
@@ -816,10 +825,10 @@
    wrapNet();
    if(player){
     if(P.mesh!==playerHost)attachPlayer();
+    const name=playerFrameClip(dt,!!playerHost?.visible);
     if(playerHost&&playerHost.visible){
      playerHost.userData.figure.visible=false;
-     const name=wavePending>0?"wave":playerClip(),speed=name==="run"?Math.min(1.5,Math.max(.9,Math.abs(P.speed)/9)):name==="walk"?Math.min(1.5,Math.max(.85,Math.abs(P.speed)/5)):1;
-     wavePending=Math.max(0,wavePending-dt);
+     const speed=name==="run"?Math.min(1.5,Math.max(.9,Math.abs(P.speed)/9)):name==="walk"?Math.min(1.5,Math.max(.85,Math.abs(P.speed)/5)):1;
      play(player,name,P.jumping?.75:speed);tick(player,dt);sit(player,seatAmount(playerHost));
     }
    }
@@ -873,7 +882,9 @@
   // and ignore a queued close event while the next session is already open.
   function finishWardrobe(){
    if(dialog.open||!camBefore)return null;
-   stageClose();P.clearInput?.();
+   // Opening already clears controls and the modal blocks gameplay input.
+   // Native close is deferred: do not erase new input delivered after dialog.close().
+   stageClose();
    const restored=dialog.returnValue!=="ok"?before:null;
    P.cam.yaw=camBefore.yaw;P.cam.dist=camBefore.dist;camBefore=null;
    if(dialog.returnValue!=="ok"){if(restored)apply(restored);if(styleBefore)for(const sl of SSL)setStyle(sl,styleBefore[sl]||"");}
@@ -1044,6 +1055,8 @@
    dialog.returnValue="";stageOpen();render();
    if(first)dialog.querySelector("h2").textContent=L("어서 오세요! 먼저 내 캐릭터를 만들어요","Welcome! First, make your character");
    dialog.showModal();
+   // A successful manual opening also satisfies the first-visit prompt.
+   if(firstRun){firstRun=false;try{localStorage.setItem(INTRO,"1");}catch(_){}}
   }
   if(K.dock?.section)K.dock.section("me",L("캐릭터","Character"),(grid,mk)=>grid.append(mk("dk-avatar","👕",L("꾸미기","Wardrobe"),()=>open())));
   else {const b=document.createElement("button");b.id="dk-avatar";b.type="button";b.textContent=L("꾸미기","Wardrobe");b.onclick=()=>open();document.getElementById("menu")?.append(b);}
@@ -1052,10 +1065,14 @@
   let firstRun=false,waited=0;
   try{firstRun=!localStorage.getItem(INTRO)&&!localStorage.getItem(KEY)&&(!navigator.webdriver||qs.get("avatarintro")==="1");}catch(_){}
   function firstRunTick(dt){
-   if(status!=="ready"||document.getElementById("loading")||document.getElementById("hud")?.hidden)return;
-   if(!document.getElementById("card")?.hidden||document.querySelector("dialog[open]"))return;
+   // Do not take control of a moving player, a vehicle or an active game mode.
+   if(status!=="ready"||document.getElementById("loading")||document.getElementById("hud")?.hidden||
+    !document.getElementById("card")?.hidden||document.querySelector("dialog[open]")||camBefore||
+    document.querySelector("#campus-chat:not([hidden])")||document.activeElement?.closest?.("input, textarea, select, [contenteditable=true]")||
+    P.hasControlInput||P.speed>.15||P.jumping||K.vehicles?.active||K.vehicles?.transition||K.boat?.active||K.waterbirds?.possessed||
+    K.gooseCinema?.active||K.combat?.down||K.combat?.recovering||K.combat?.reacting){waited=0;return;}
    if((waited+=dt)<.8)return;
-   firstRun=false;try{localStorage.setItem(INTRO,"1");}catch(_){}open(true);
+   open(true);
   }
 
   // Like KAIST, retry the initial assets on an explicit wardrobe request.

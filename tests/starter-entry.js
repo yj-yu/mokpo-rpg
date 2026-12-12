@@ -1,5 +1,30 @@
 // Real input regression: keyboard E and mobile action button on the actual map.
 const assert=require("node:assert/strict");
+// Some campuses spawn outside the first story radius. Approach that actual
+// objective using the same test positioning as the starter door below.
+function approachFreshGate(){
+ const K=window.__g,P=K.player,S=K.role.state;
+ if(S.role!=="fresh")throw Error("Fresh role not selected");
+ if(S.step===1)return {alreadyArrived:true};
+ const t=K.role.target(),gate=K.spots?.gate;
+ if(S.step!==0||!gate||!t||t.x!==gate.c[0]||t.z!==gate.c[1]||!(t.r>0))throw Error("Fresh gate objective unavailable");
+ const distance=Math.hypot(P.pos.x-t.x,P.pos.z-t.z);
+ if(distance<t.r)return {distance,moved:false};
+ // Pick an unblocked point strictly within the actual gate radius, outside
+ // other landmark radii, so their stories cannot mask the first gate card.
+ const candidates=[[t.x,t.z]];
+ for(let d=4;d<t.r;d+=4)for(let i=0;i<16;i++){
+  const a=i*Math.PI/8;candidates.push([t.x+d*Math.cos(a),t.z+d*Math.sin(a)]);
+ }
+ for(const [x,z] of candidates){
+  if(Object.values(K.spots).some(s=>s!==gate&&Math.hypot(x-s.c[0],z-s.c[1])<(s.r||18)))continue;
+  if(P.blocked(x,z)||K.vehicles.occupiedAt(x,z))continue;
+  const y=K.walkHeightAt(x,z);if(!Number.isFinite(y))continue;
+  P.pos.set(x,y,z);
+  return {distance,moved:true,arrivalDistance:Math.hypot(x-t.x,z-t.z)};
+ }
+ throw Error("No safe approach to fresh gate objective");
+}
 module.exports=async({browser,base,out})=>{
  const failures=[];
  for(const mobile of [false,true]){
@@ -9,36 +34,29 @@ module.exports=async({browser,base,out})=>{
   try{
    await page.goto(base+"index.html?gfx=low&server=off&weather=off");
    await page.waitForFunction(()=>window.__g?.vehicles?.starter&&window.__g?.player&&window.__g?.role&&!document.getElementById("hud").hidden,null,{timeout:120000});
-   // Run 47382079557: an open role/help card intercepted desktop E and hid
-   // mobile #b-act (gwanak-theme.css). Complete onboarding like mobiletest.js
-   // before freezing frame hooks. Do not dismiss cards during the actual ride.
+   // Select the fresh role, approach its real first objective if necessary,
+   // then wait for the actual story and acknowledge it through its UI.
    stage="role selection";
-   // A fresh spawn already inside its first landmark must actually finish that
-   // step before dismissing onboarding. Slow software rendering can delay the
-   // arrival card until after a fixed number of dismissals (run 47642032878).
-   const spawnArrival=await page.evaluate(()=>{
-    const K=window.__g;K.role.setRole("fresh");
-    const step=K.role.state.step,t=K.role.target(),p=K.player.pos;
-    return step===0&&!!t&&Number.isFinite(t.r)&&Math.hypot(p.x-t.x,p.z-t.z)<t.r;
-   });
-   await page.waitForFunction(()=>window.__g.role.state.role==="fresh");
-   if(spawnArrival){
-    stage="initial landmark arrival";
-    await page.waitForFunction(()=>window.__g.role.state.step>0,null,{timeout:120000});
-   }
-   for(let i=0;i<4;i++){
-    await page.waitForTimeout(700);
-    await page.evaluate(()=>window.__g.closeCard());
-   }
-   await page.waitForTimeout(800);
-   stage="onboarding card/dialog clearance";
-   await page.waitForFunction(()=>document.getElementById("card").hidden&&!document.querySelector("dialog[open]"),null,{timeout:5000});
+   await page.evaluate(()=>window.__g.role.setRole("fresh"));
+   stage="approach fresh gate";
+   const gateApproach=await page.evaluate(approachFreshGate);
+   console.log("fresh gate approach",mobile?"mobile":"desktop",JSON.stringify(gateApproach));
+   stage="onboarding story acknowledgement";
+   await page.waitForFunction(()=>{
+    const K=window.__g,card=document.getElementById("card");
+    return K?.entered&&K.role.state.role==="fresh"&&K.role.state.step===1&&
+     !card.hidden&&/^(정문에서 출발하기|Start at the Main Gate)$/.test(card.querySelector("h2")?.textContent||"");
+   },null,{timeout:60000});
+   const continueButton=page.locator("#card #c-close");
+   if(mobile)await continueButton.tap({timeout:10000});else await continueButton.click({timeout:10000});
+   await page.waitForFunction(()=>window.__g.role.state.step===1&&document.getElementById("card").hidden&&!document.querySelector("dialog[open]"),null,{timeout:30000});
    stage="action button visibility";
    if(mobile)await page.locator("#b-act").waitFor({state:"visible",timeout:5000});
    stage="starter approach and entry";
    const info=await page.evaluate(()=>{
     const K=window.__g,V=K.vehicles,P=K.player,v=V.starter,st=window.SCHOOL.start;
-    K.closeCard?.();for(const d of document.querySelectorAll("dialog[open]"))d.close();document.activeElement?.blur();
+    if(!document.getElementById("card").hidden||document.querySelector("dialog[open]"))throw Error("Unexpected modal before boarding");
+    document.activeElement?.blur();
     window.starterActs=0;window.starterKeys=0;window.starterTaps=0;K.on("act",()=>window.starterActs++);window.addEventListener("keydown",e=>{if(e.code==="KeyE")window.starterKeys++;},true);
     document.getElementById("b-act").addEventListener("click",()=>window.starterTaps++,true);
     window.starterSnapshot=()=>{const V=K.vehicles;return{active:V.active===v,phase:V.transition?.phase,speed:v.speed,impact:!!v.impact,exit:V.exitStatus,keys:window.starterKeys,taps:window.starterTaps,acts:window.starterActs,cardHidden:document.getElementById("card").hidden,cardTitle:document.getElementById("card").hidden?null:document.querySelector("#card h2")?.textContent,dialogs:[...document.querySelectorAll("dialog[open]")].map(d=>d.id),focus:document.activeElement?.tagName,focusId:document.activeElement?.id,jumping:P.jumping,down:K.combat.down,recovering:K.combat.recovering,prompt:V.prompt(),shuttle:K.shuttleJob.prompt(),blocked:P.blocked(P.pos.x,P.pos.z),occupied:V.occupiedAt(P.pos.x,P.pos.z),toast:document.getElementById("toasts")?.textContent};};
